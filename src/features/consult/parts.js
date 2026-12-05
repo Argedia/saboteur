@@ -4,7 +4,10 @@
 // dialog, the full rule in Spanish; folded underneath, the rulebook's
 // original English text and its page in the PDF.
 
-export const PDF = "Saboteur20_rules_english.pdf";
+// The rulebook as AMIGO publishes it (the same file the app's texts and
+// images come from; not distributed with the app).
+export const PDF =
+  "https://blog.amigo-spiele.de/content/ap/rule/02402-GB-AmigoRule.pdf";
 
 export const SETS = {
   base: { label: "Juego base" },

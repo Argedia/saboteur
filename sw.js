@@ -77,8 +77,8 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
   const address = url.origin + url.pathname;
-  // Opening the app (the PDF
-  // are opened from the network).
+  // Opening the app (the rulebook PDF, on AMIGO's site, is opened from the
+  // network).
   if (START.includes(address) && APP_URLS.size)
     return event.respondWith(stored(APP, request, scoped("index.html")));
   if (IMAGE.test(url.pathname))

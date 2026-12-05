@@ -1,6 +1,6 @@
 # Saboteur · Compañero de mesa
 
-Aplicación en español para acompañar una partida física de **Saboteur 20 aniversario** (juego base, Saboteur 2, cartas del Campeonato, mini expansiones y variantes). Sin cuentas ni servidor de datos. Las reglas y las ilustraciones proceden del reglamento incluido (`Saboteur20_rules_english.pdf`).
+Aplicación en español para acompañar una partida física de **Saboteur 20 aniversario** (juego base, Saboteur 2, cartas del Campeonato, mini expansiones y variantes). Sin cuentas ni servidor de datos. Las reglas y las ilustraciones proceden del [reglamento oficial en inglés](https://blog.amigo-spiele.de/content/ap/rule/02402-GB-AmigoRule.pdf) de AMIGO, que la app enlaza en cada ficha (no se distribuye con ella).
 
 ## Abrir la aplicación
 
@@ -71,11 +71,13 @@ npm run build
 
 Las pruebas de navegador usan Chrome instalado en el equipo, con viewport de escritorio y emulación móvil de Chromium.
 
+Publicada en **https://argedia.github.io/saboteur/**: cada push a `main` pasa formato, pruebas unitarias y de navegador, y publica en GitHub Pages (`.github/workflows/deploy.yml`).
+
 `npm run build` genera `dist/`, listo para un alojamiento estático; `BASE_PATH` fija la ruta base (por ejemplo `/saboteur/`). El service worker (`sw.js`) guarda la app y sus imágenes la primera vez que se abre; en `localhost` no se registra.
 
 ## Imágenes
 
-Para regenerarlas, instala **PyMuPDF** y **Pillow** y ejecuta:
+Para regenerarlas, descarga el reglamento como `Saboteur20_rules_english.pdf` en la raíz del proyecto (está en `.gitignore`), instala **PyMuPDF** y **Pillow** y ejecuta:
 
 ```sh
 python scripts/extract_content.py
@@ -83,6 +85,6 @@ python scripts/extract_content.py
 
 Las cartas del reglamento están dibujadas en capas (ilustración, iconos de esquina, marca de Saboteur 2), así que la mayoría se obtiene renderizando su región de la página; las esquinas se recortan redondeadas y los iconos redondos en círculo. El esquema de la mesa no es una imagen: se dibuja con las cartas reales para cada combinación.
 
-La versión anterior (generada con Codex) se conserva en `.tools/codex-version/`.
+La versión anterior (generada con Codex) se conserva solo en local, en `.tools/codex-version/` (fuera de git).
 
-Reglas e ilustraciones © AMIGO Spiel + Freizeit GmbH, 2004–2024. La inclusión del PDF y sus imágenes no concede una licencia para redistribuirlos.
+Reglas e ilustraciones © AMIGO Spiel + Freizeit GmbH, 2004–2024. La inclusión de imágenes extraídas del reglamento no concede una licencia para redistribuirlas.

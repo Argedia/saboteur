@@ -2,3 +2,5 @@ node_modules/
 dist/
 .tools/
 test-results/
+# The rulebook (© AMIGO): download it to regenerate the images, see README.
+Saboteur20_rules_english.pdf

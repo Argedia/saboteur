@@ -18,7 +18,6 @@ for (const file of [
   "manifest.webmanifest",
   "src",
   "assets",
-  "Saboteur20_rules_english.pdf",
 ])
   await cp(file, `dist/${file}`, { recursive: true });
 const indexPath = path.join(output, "index.html");

@@ -1,0 +1,249 @@
+/* Base: reset, text, links, buttons and fields; the rulebook's banners. */
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+button,
+input {
+  font: inherit;
+}
+button {
+  color: inherit;
+  cursor: pointer;
+  background: none;
+  border: 0;
+  touch-action: manipulation;
+}
+button,
+a,
+summary {
+  -webkit-tap-highlight-color: transparent;
+}
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+button:focus-visible,
+a:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+p {
+  line-height: 1.6;
+  margin: 0 0 16px;
+}
+h1,
+h2,
+h3 {
+  color: var(--text);
+  margin: 0;
+}
+h1,
+h2 {
+  font-family: var(--serif);
+  font-weight: 500;
+}
+h1 {
+  color: var(--maroon);
+  font-size: 36px;
+  line-height: 1.2;
+  font-variant: small-caps;
+}
+h2 {
+  font-size: 25px;
+}
+h3 {
+  font-size: 20px;
+  font-weight: 600;
+}
+/* The rulebook's section heading: a maroon plaque (near-black in Saboteur 2)
+   with a thin cream line inside and the title in small capitals. */
+.banner {
+  display: block;
+  margin: 0 0 14px;
+  padding: 7px 18px 9px;
+  border-radius: 14px;
+  background: var(--banner);
+  box-shadow:
+    inset 0 0 0 2px var(--banner),
+    inset 0 0 0 3px #f3dcc0,
+    0 1px 2px #0003;
+  color: var(--cream);
+  font: 500 23px/1.2 var(--serif);
+  font-variant: small-caps;
+  letter-spacing: 0.03em;
+  text-align: center;
+}
+.eyebrow {
+  display: block;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  line-height: 1.5;
+}
+.muted {
+  color: var(--muted);
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.button {
+  min-height: 48px;
+  border-radius: 8px;
+  padding: 12px 22px;
+  font-weight: 700;
+  font-size: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+.primary {
+  background: var(--maroon);
+  color: var(--cream);
+  border: 1px solid var(--maroon-dark);
+  box-shadow:
+    inset 0 0 0 1px #f3dcc055,
+    0 1px 2px #0003;
+}
+.button:not(.primary) {
+  border: 1px solid var(--line);
+  background: var(--paper-light);
+  color: var(--accent);
+}
+.text-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 44px;
+  color: var(--accent);
+  font-size: 15px;
+  font-weight: 600;
+  padding: 8px 0;
+  text-align: left;
+}
+.text-button.small {
+  font-size: 14px;
+  min-height: 32px;
+  gap: 8px;
+}
+summary {
+  cursor: pointer;
+  min-height: 48px;
+  padding: 12px 0;
+  color: var(--accent);
+  font-size: 16px;
+  line-height: 1.5;
+}
+.icon-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  min-width: 44px;
+  height: 44px;
+  border-radius: 6px;
+  font-size: 26px;
+  color: var(--muted);
+}
+input {
+  width: 100%;
+  min-height: 48px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 12px;
+  background: var(--paper-light);
+  color: var(--text);
+  font-size: 16px;
+}
+input::placeholder {
+  color: #8c7b69;
+}
+input:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+.warning {
+  color: var(--maroon-dark);
+  border: 1px solid #c58f74;
+  border-radius: 8px;
+  background: #f7dcc6;
+  padding: 16px;
+  font-size: 15px;
+}
+.button:not(.primary):active,
+.icon-button:active {
+  background: var(--tint);
+}
+.primary:active:not(:disabled) {
+  background: var(--maroon-dark);
+}
+.button.small {
+  min-height: 40px;
+  padding: 8px 16px;
+  font-size: 15px;
+}
+.button.wide {
+  width: 100%;
+}
+@media (max-width: 760px) {
+  h1 {
+    font-size: 30px;
+  }
+  .banner {
+    font-size: 21px;
+  }
+  .text-button {
+    font-size: 16px;
+  }
+  body {
+    padding-bottom: var(--tabbar-space);
+  }
+}
+@media (max-width: 560px) {
+  h1 {
+    font-size: 26px;
+  }
+}
+@media (hover: hover) {
+  /* Hover styles only where a real pointer can hover; on touch they would stick. */
+  a:hover,
+  .text-button:hover {
+    text-decoration: underline;
+  }
+  .primary:hover:not(:disabled) {
+    background: #8f2c2e;
+  }
+  .button:not(.primary):hover {
+    border-color: var(--accent);
+    background: var(--paper);
+  }
+  .icon-button:hover {
+    background: var(--tint-faint);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

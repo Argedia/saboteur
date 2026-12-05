@@ -1,0 +1,334 @@
+[
+  {
+    "id": "objetivo",
+    "kind": "rule",
+    "set": "base",
+    "name": "La idea del juego",
+    "alias": "The Idea of the Game",
+    "page": 4,
+    "summary": "Los buscadores quieren llegar al oro; los saboteadores, impedirlo.",
+    "text": [
+      "Todos buscáis oro, pero no todos los enanos trabajan juntos. Como buscador de oro intentas crear una conexión sin interrupciones entre la carta de inicio y el destino con el tesoro. Como saboteador, tu objetivo es impedirlo, sin actuar de forma demasiado evidente."
+    ],
+    "original": [
+      "You're all out seeking precious gold. However, not all dwarves are working together. As a Gold Miner, you try to create an unbroken connection between the start card and the goal card with the golden treasure. As a Saboteur, your goal is to prevent this. Make sure you don't act too obviously, though, or the other players will be able to stop your plans!"
+    ]
+  },
+  {
+    "id": "preparacion-base",
+    "kind": "rule",
+    "set": "base",
+    "name": "Preparación del juego base",
+    "alias": "Setup",
+    "page": 4,
+    "summary": "Roles según jugadores, inicio y 3 destinos, mano inicial y oro.",
+    "text": [
+      "Toma las 44 cartas de camino, las 27 de acción y las 11 de enano del juego base (sin marcas en la cara).",
+      "Según el número de jugadores se usan estos enanos: 3 jugadores, 1 saboteador + 3 buscadores; 4, 1 + 4; 5, 2 + 4; 6, 2 + 5; 7, 3 + 5; 8, 3 + 6; 9, 3 + 7; 10, todas las cartas de enano. Las demás vuelven a la caja.",
+      "Baraja las cartas de enano y reparte 1 a cada jugador. Mira la tuya en secreto y déjala boca abajo delante de ti. Aparta la que sobra boca abajo. Las cartas de enano solo se revelan al final de la ronda.",
+      "Separa la carta de inicio (escalera a ambos lados) y los 3 destinos (dorso marrón). Baraja los destinos y colócalos como en el esquema: el inicio, 7 cartas de hueco y los 3 destinos, con 1 carta de hueco entre ellos.",
+      "Baraja las 40 cartas de camino restantes con todas las de acción. Reparte: 6 cartas con 3–5 jugadores, 5 con 6–7 y 4 con 8–10. El resto forma el mazo de robo boca abajo; deja sitio para un descarte boca abajo.",
+      "Baraja las cartas de oro y déjalas boca abajo para el final de la ronda."
+    ],
+    "original": [
+      "Take the 44 path cards, 27 action cards, and 11 dwarf cards for the base game (no markings on the cards' fronts).",
+      "Depending on the number of players, you need a certain mix of Gold Miners and Saboteurs on the dwarf cards: 3 players: 1 Saboteur + 3 Gold Miners; 4 players: 1 Saboteur + 4 Gold Miners; 5 players: 2 Saboteurs + 4 Gold Miners; 6 players: 2 Saboteurs + 5 Gold Miners; 7 players: 3 Saboteurs + 5 Gold Miners; 8 players: 3 Saboteurs + 6 Gold Miners; 9 players: 3 Saboteurs + 7 Gold Miners; 10 players: all dwarf cards. Put any dwarf cards you don't need back in the box.",
+      "Shuffle the dwarf cards and deal 1 of them to each player. Look at your own card in secret and put it in front of you, face down. Put the one left-over dwarf card aside, face down. You'll only reveal the dwarf cards at the end of the round.",
+      "Separate the start card (ladder on both sides) and the 3 goal cards (brown back) from the other path cards. One of the goal cards has the golden treasure on its front, the other two each show a black rock. Shuffle the goal cards and place them on the table with the start card as shown below.",
+      "Shuffle the remaining 40 path cards together with all the action cards. Deal the following cards from this deck to each player: 3–5 players: 6 cards each; 6–7 players: 5 cards each; 8–10 players: 4 cards each. The cards you haven't dealt make up the face-down draw deck. Leave some space next to it for a face-down discard pile.",
+      "Shuffle the gold cards and get them ready for the end of the round in a face-down deck."
+    ]
+  },
+  {
+    "id": "turno-base",
+    "kind": "rule",
+    "set": "base",
+    "name": "Tu turno",
+    "alias": "Playing the Game",
+    "page": 6,
+    "summary": "Juega exactamente 1 carta (camino, acción o descarte) y roba 1.",
+    "text": [
+      "Empieza el jugador más joven y se sigue en sentido horario. En tu turno debes jugar exactamente 1 carta de tu mano: 1 carta de camino, 1 carta de acción, o pasar poniendo 1 carta boca abajo en el descarte.",
+      "Después roba 1 carta del mazo. Tu turno termina y sigue el jugador de tu izquierda.",
+      "Si el mazo se agota, ya no se roba. El descarte no se vuelve a barajar."
+    ],
+    "original": [
+      "The youngest player goes first. After that, you take turns in a clockwise direction. On your turn, you must play exactly 1 card from your hand. You have the following options: Play 1 path card; Play 1 action card; Pass and put 1 card on the discard pile, face down.",
+      "After that, you must draw 1 card from the draw deck and add it to your hand. This ends your turn and the player to your left goes next.",
+      "Note: If the draw deck runs out, stop drawing cards. Don't reshuffle the discard pile."
+    ]
+  },
+  {
+    "id": "jugar-camino",
+    "kind": "rule",
+    "set": "base",
+    "name": "Jugar una carta de camino",
+    "alias": "Playing a Path Card",
+    "page": 6,
+    "summary": "Junto a otra carta, encajando por todos los lados y conectada al inicio.",
+    "text": [
+      "Con las cartas de camino creáis una red de túneles del inicio a los destinos. Se pueden colocar en cualquier dirección y tan lejos como queráis.",
+      "La carta nueva debe colocarse justo al lado de una que ya esté en la mesa. Todos los caminos de todos sus lados deben encajar exactamente. No se pueden colocar en horizontal.",
+      "Importante: una carta de camino nueva siempre debe tener una conexión sin interrupciones con la carta de inicio."
+    ],
+    "original": [
+      "Over the course of the game, you'll create a network of tunnels using your path cards that will lead from the start card to the goal cards. You can place the path cards next to each other as far as you want in every direction.",
+      "When you play a path card, you must follow these rules: The new path card must be placed directly adjacent to one that's already on the table. All paths on all sides must match up with each other exactly. You can't place path cards horizontally.",
+      "Important: A newly placed path card must always have an unbroken connection with the start card."
+    ]
+  },
+  {
+    "id": "jugar-accion",
+    "kind": "rule",
+    "set": "base",
+    "name": "Jugar una carta de acción",
+    "alias": "Playing an Action Card",
+    "page": 6,
+    "summary": "Delante de ti o de otro: bloquear, reparar, derrumbar o mirar un destino.",
+    "text": [
+      "Según su función, la carta de acción se coloca delante de ti o de otro jugador. Las cartas de acción sirven para bloquear a otros jugadores, quitar bloqueos, retirar cartas de la red de túneles u obtener información sobre los destinos.",
+      "En Saboteur 2 solo puedes tener delante 1 copia de cada carta de acción a la vez."
+    ],
+    "original": [
+      "Depending on its function, you place an action card either in front of yourself or another player. Action cards allow you to block other players, remove blockades, take cards from the tunnel network, or gain information about the goal cards.",
+      "Note: You may only have 1 copy of each action card in front of you at any one time."
+    ]
+  },
+  {
+    "id": "pasar-base",
+    "kind": "rule",
+    "set": "base",
+    "name": "Pasar",
+    "alias": "Passing",
+    "page": 8,
+    "summary": "Si no puedes o no quieres jugar, descarta 1 carta boca abajo.",
+    "text": [
+      "Si no puedes jugar una carta o no quieres, debes pasar: pon 1 carta cualquiera de tu mano boca abajo en el descarte."
+    ],
+    "original": [
+      "If you can't play a card or choose not to, you must pass. Place any 1 card from your hand on the discard pile face down."
+    ]
+  },
+  {
+    "id": "fin-ronda-base",
+    "kind": "rule",
+    "set": "base",
+    "name": "Fin de la ronda",
+    "alias": "The End of a Round",
+    "page": 8,
+    "summary": "Al llegar al oro, o cuando nadie tiene cartas que jugar.",
+    "text": [
+      "Si juegas una carta de camino que llega a un destino y crea un túnel sin interrupciones desde el inicio, revela ese destino. Si es el oro, la ronda termina. Si es piedra, la ronda continúa: el destino se queda en su sitio, girado para que sus caminos encajen.",
+      "En casos raros no todos los caminos de un destino encajan: se acepta como excepción, solo para destinos.",
+      "La ronda también termina cuando nadie tiene ya cartas en la mano que jugar.",
+      "Revelad las cartas de enano: ¿quién era buscador y quién saboteador?"
+    ],
+    "original": [
+      "If you play a path card that both reaches one of the goal cards and has created an unbroken tunnel from the start card to that goal card, reveal the goal card. If it shows the gold, the round ends. If it shows a black rock, the round continues. The goal card remains in its position so that the paths on all its sides match up again.",
+      "Note: In rare cases, not all paths on a goal card may match up. As an exception, that's okay, but only for a goal card.",
+      "The round also ends when you all run out of cards in your hands to play.",
+      "Reveal your dwarf cards: Who was a Gold Miner, who was a Saboteur?"
+    ]
+  },
+  {
+    "id": "oro-base",
+    "kind": "rule",
+    "set": "base",
+    "name": "Reparto de las cartas de oro",
+    "alias": "Distributing the Gold Cards",
+    "page": 8,
+    "summary": "Buscadores: tantas cartas como buscadores. Saboteadores: 4, 3 o 2 pepitas.",
+    "text": [
+      "Ganan los buscadores si se creó un camino sin interrupciones del inicio al destino con el oro. Roba boca abajo tantas cartas de oro como buscadores haya en la ronda (por ejemplo, 5 cartas para 5 buscadores). Quien llegó al oro las toma todas, elige una y pasa el resto al siguiente jugador en sentido antihorario, que también elige una, y así hasta que todos los buscadores tengan una. Los saboteadores no reciben nada.",
+      "Si un saboteador crea el camino al oro, ganan igualmente los buscadores. El reparto empieza por el primer buscador a la derecha del saboteador.",
+      "Ganan los saboteadores si la ronda termina sin que nadie llegue al oro. Con 1 saboteador, recibe cartas de oro por 4 pepitas; con 2 o 3, cada uno recibe 3; con 4, cada uno recibe 2.",
+      "Con 3 o 4 jugadores puede haber rondas sin saboteador. Si en ese caso no se llega al oro, nadie recibe oro.",
+      "Mantén tus cartas de oro en secreto hasta el final de la partida."
+    ],
+    "original": [
+      "The Gold Miners win if an unbroken path from the start card to the goal card with the gold was created. Draw as many cards from the gold card deck, face down, as there were Gold Miners in this round, e.g., 5 gold cards for 5 Gold Miners. The Gold Miner player who reached the goal card with the gold takes all of them, picks one, and passes the rest to the next player in a counterclockwise direction. They also pick one, and so on until all Gold Miners have received a gold card. The Saboteurs go empty-handed this round.",
+      "Note: If a Saboteur creates the path to the gold, the Gold Miners still win. Distribute the gold cards as described above, starting with the first Gold Miner to the Saboteur's right. Saboteurs go empty-handed in this case, too.",
+      "The Saboteurs win if the round ends and no one has reached the goal card with the gold. If there is only 1 Saboteur in the round, they receive gold cards worth 4 nuggets. If there are 2 or 3, they each receive gold cards worth 3 nuggets, and if there are 4, they each get 2 nuggets.",
+      "Note: If you play with 3 or 4 players, there can be rounds without a Saboteur at all. If you don't reach the goal card with the gold in this case, no one gets any gold cards.",
+      "Keep your gold cards secret from the other players until the end of the game."
+    ]
+  },
+  {
+    "id": "nueva-ronda-base",
+    "kind": "rule",
+    "set": "base",
+    "name": "Nueva ronda",
+    "alias": "Starting a New Round",
+    "page": 9,
+    "summary": "Se prepara todo de nuevo; empieza quien está a la izquierda del último en jugar.",
+    "text": [
+      "Tras repartir el oro, prepara la siguiente ronda como en la preparación: baraja y reparte de nuevo las cartas de enano, coloca el inicio y los destinos, baraja todas las cartas de camino y de acción y reparte una mano nueva. Cada uno conserva el oro ganado.",
+      "Empieza la nueva ronda el jugador a la izquierda de quien jugó la última carta de la ronda anterior."
+    ],
+    "original": [
+      "After you've distributed the gold cards, prepare the next round as described under Setup above: Reshuffle the dwarf cards and deal them out, place the start and goal cards to begin the tunnel network as before, shuffle all path and action cards, and deal new cards to each player. Of course, you'll all keep the gold cards you won in the last round until the end of the game.",
+      "The player to the left of the one who played the last card of the preceding round starts the new round."
+    ]
+  },
+  {
+    "id": "fin-partida",
+    "kind": "rule",
+    "set": "base",
+    "name": "Fin de la partida",
+    "alias": "The End of the Game",
+    "page": 9,
+    "summary": "Tras la tercera ronda gana quien tiene más oro; los empates comparten la victoria.",
+    "text": [
+      "La partida termina tras la tercera ronda. Sumad el oro de cada uno: gana quien tenga más. En caso de empate, todos los empatados comparten la victoria."
+    ],
+    "original": [
+      "The game ends after the third round. Add the gold nuggets on your gold cards together. The player with the most gold nuggets wins the game. If there is a tie, all players involved share the victory."
+    ]
+  },
+  {
+    "id": "preparacion-s2",
+    "kind": "rule",
+    "set": "s2",
+    "name": "Preparación de Saboteur 2",
+    "alias": "Setup",
+    "page": 12,
+    "summary": "Todos los caminos y acciones, 10 cartas apartadas, 6 en mano y 15 enanos.",
+    "text": [
+      "Las reglas del juego base siguen valiendo en general; Saboteur 2 añade y cambia algunas. Necesitas las cartas de camino y de acción del juego base; las demás cartas del juego base vuelven a la caja.",
+      "Inicio y destinos se colocan igual que en el juego base.",
+      "Baraja todas las cartas de camino y de acción de Saboteur y Saboteur 2. Aparta las 10 primeras: no se usan hasta la siguiente ronda. Reparte 6 cartas a cada jugador boca abajo. El resto forma el mazo de robo; deja sitio para el descarte.",
+      "Baraja las 15 cartas de enano de la expansión y reparte 1 a cada jugador. Mira la tuya en secreto y déjala boca abajo. Las que sobran forman un mazo boca abajo aparte.",
+      "Por último, ten a mano las piezas de oro."
+    ],
+    "original": [
+      "You'll need all path and action cards from the Saboteur base game. All other cards from the base game can go back in the box–you won't need them.",
+      "The setup for start and goal cards is the same as in the base game.",
+      "Shuffle all path and action cards from Saboteur and Saboteur 2 together. Put aside the top 10 cards of the deck: You won't need them until the next round. Then, deal 6 cards to each player, face down. The remaining cards make up the face-down draw deck. Leave some space for a face-down discard pile next to it.",
+      "Shuffle all 15 dwarf cards in this expansion and deal 1 to each player. Look at your dwarf cards in secret and put them down in front of you, face down. As usual, you'll only reveal them at the end of the round. Put aside the remaining dwarf cards as a face-down deck.",
+      "Finally, get the gold pieces ready."
+    ]
+  },
+  {
+    "id": "turno-s2",
+    "kind": "rule",
+    "set": "s2",
+    "name": "Tu turno en Saboteur 2",
+    "alias": "Playing the Game",
+    "page": 12,
+    "summary": "Elige exactamente 1 de 4 opciones; cada una indica cuántas cartas robas.",
+    "text": [
+      "Empieza el jugador más joven y se sigue en sentido horario. En tu turno eliges exactamente una de estas opciones: jugar 1 carta de camino (robas 1), jugar 1 carta de acción (robas 1), descartar 2 cartas y quitar 1 carta de delante de ti (robas 1), o pasar descartando de 1 a 3 cartas boca abajo (robas las mismas).",
+      "Si el mazo se agota, ya no se roba y el descarte no se baraja. Aun así debes elegir una de las 4 opciones. Si te quedas sin cartas, te saltas el turno el resto de la ronda."
+    ],
+    "original": [
+      "The youngest player goes first, then you take turns in a clockwise direction. On your turn, you must pick exactly one of the following options: Play 1 path card (draw 1); Play 1 action card (draw 1); Discard 2 cards and remove a card from in front of you (draw 1); Pass and discard 1 to 3 cards, face down (draw 1 to 3). Then, your turn ends and the player to your left is up.",
+      "Note: If the draw deck runs out, don't draw any more cards. Don't reshuffle the discard pile. On your turn, you still have to pick 1 of the 4 options. If you run out of cards, your turn is skipped over for the rest of the round."
+    ]
+  },
+  {
+    "id": "descartar-dos",
+    "kind": "rule",
+    "set": "s2",
+    "name": "Descartar dos cartas",
+    "alias": "Discarding Two Cards",
+    "page": 15,
+    "summary": "Descarta 2 y quita 1 carta de acción de delante de ti; robas solo 1.",
+    "text": [
+      "Pon 2 cartas cualesquiera de tu mano en el descarte. Después quita 1 carta de acción que elijas de delante de ti.",
+      "Al final del turno robas 1 carta, así que sigues jugando con 1 carta menos que antes."
+    ],
+    "original": [
+      "Take any 2 cards from your hand and put them on the discard pile. Then remove 1 action card of your choice from in front of you. At the end of your turn, you draw 1 card and continue playing with 1 less card in your hand than before."
+    ]
+  },
+  {
+    "id": "pasar-s2",
+    "kind": "rule",
+    "set": "s2",
+    "name": "Pasar en Saboteur 2",
+    "alias": "Passing",
+    "page": 15,
+    "summary": "Descarta de 1 a 3 cartas boca abajo y roba las mismas.",
+    "text": [
+      "Si no puedes jugar una carta o no quieres, debes pasar. Pon de 1 a 3 cartas boca abajo en el descarte y roba del mazo el mismo número de cartas."
+    ],
+    "original": [
+      "If you can't play a card or choose not to, you must pass. Put 1 to 3 of your cards on the discard pile, face down. Then, draw the same number of cards from the draw deck and take them into your hand."
+    ]
+  },
+  {
+    "id": "fin-ronda-s2",
+    "kind": "rule",
+    "set": "s2",
+    "name": "Fin de la ronda en Saboteur 2",
+    "alias": "The End of a Round",
+    "page": 15,
+    "summary": "En cuanto se conecta el inicio con el oro, o cuando nadie tiene cartas.",
+    "text": [
+      "La ronda termina en cuanto se crea una conexión entre la carta de inicio y el destino con el oro. También termina cuando nadie tiene ya cartas en la mano que jugar."
+    ],
+    "original": [
+      "The round ends immediately when you've created a connection between the start card and the goal card with the gold. The round also ends when none of you have any cards left to play in your hands."
+    ]
+  },
+  {
+    "id": "oro-s2",
+    "kind": "rule",
+    "set": "s2",
+    "name": "Reparto del tesoro",
+    "alias": "Distributing the Treasure",
+    "page": 16,
+    "summary": "Según el tamaño del grupo ganador: 5, 4, 3, 2 o 1 de oro por enano.",
+    "text": [
+      "Según se haya creado o no un camino sin interrupciones al oro, ganan los buscadores o los saboteadores. Si una puerta corta el camino al oro, solo ganan los buscadores del color correspondiente.",
+      "Mirad qué enanos forman el grupo ganador, incluidos el jefe y el aprovechado si están en juego. Según cuántos sean, cada uno recibe: 1 enano, 5 de oro; 2 enanos, 4 cada uno; 3, 3 cada uno; 4, 2 cada uno; 5 o más, 1 cada uno. El jefe recibe 1 menos y el aprovechado 2 menos.",
+      "Deja tus piezas de oro boca abajo delante de ti. Puedes cambiarlas por otras del mismo valor en cualquier momento.",
+      "Después se resuelven los robos. Si hay varios, empieza quien jugó su robo el último y siguen los demás en sentido horario.",
+      "Quien siga atrapado al final de la ronda no cuenta para el reparto, sea cual sea su carta de enano: no forma parte del grupo ganador y tampoco puede robar.",
+      "Ejemplo: en juego hay 1 buscador azul, 2 verdes, 1 jefe, 1 aprovechado y 2 saboteadores. El jefe completa el camino al tesoro, cortado por una puerta azul. Ganan el buscador azul, el jefe y el aprovechado: grupo de 3. El buscador azul recibe 3, el jefe 3 − 1 = 2 y el aprovechado 3 − 2 = 1. Los dos saboteadores tienen robo, pero uno está atrapado: solo el otro quita 1 de oro a quien elija."
+    ],
+    "original": [
+      "Depending on whether you managed to create an unbroken path from the start card to the goal card with the gold or not, either the Gold Miners or the Saboteurs win. If the path to the gold is blocked by a door, only the Gold Miners of the corresponding color win.",
+      "Check which dwarves are part of the winning group, including the Boss and the Profiteer if they are in the game. Depending on the number of dwarves in the group, each dwarf gets as many gold pieces as the table below shows: 1 dwarf: 5 gold; 2 dwarves: 4 gold each; 3 dwarves: 3 gold each; 4 dwarves: 2 gold each; 5 or more dwarves: 1 gold each. Note: The Boss and the Profiteer get 1 or 2 gold fewer than the rest, depending on their role.",
+      "Place your gold pieces in front of you, face down. You can swap out your gold for other pieces of the same value but different denominations at any time.",
+      "Next, deal with Theft cards. If more than one of you have a theft card in front of you, start with the last player to play their Theft card. The other players follow in a clockwise direction.",
+      "Note: If a player is still Trapped at the end of the round, they are not considered when it comes to distributing the treasure, no matter what dwarf card they have. They don't count towards the winning group, and they can't carry out a Theft, either.",
+      "Example of distributing the treasure—These dwarves are in play: 1 blue Gold Miner, 2 green Gold Miners, 1 Boss, 1 Profiteer, 2 Saboteurs. The Boss completes the path to the goal card with the treasure. The way is blocked by a blue door. Both Saboteurs have a Theft card in front of them. One Saboteur is Trapped. This leads to the following gold distribution: The blue Gold Miner has won, along with the Boss and the Profiteer. The winning group thus consists of 3 dwarves. The blue Gold Miner receives 3 gold, the Boss gets 3-1 = 2 gold, the Profiteer gets 3-2 = 1 gold. The Saboteur with the Theft card takes 1 gold from any other player of their choice. The other Saboteur with the same card gets nothing because they're Trapped."
+    ]
+  },
+  {
+    "id": "nueva-ronda-s2",
+    "kind": "rule",
+    "set": "s2",
+    "name": "Nueva ronda en Saboteur 2",
+    "alias": "Starting a New Round",
+    "page": 17,
+    "summary": "Se baraja todo, incluidas las 10 apartadas, y se apartan otras 10.",
+    "text": [
+      "Tras repartir el oro, prepara la siguiente ronda como en la preparación: baraja y reparte de nuevo las cartas de enano, coloca el inicio y los destinos y baraja todas las cartas de camino y de acción, incluidas las 10 que se apartaron. Aparta de nuevo las 10 primeras y reparte 6 cartas a cada jugador. Cada uno conserva su oro.",
+      "Empieza la nueva ronda el jugador a la izquierda de quien jugó la última carta de la ronda anterior."
+    ],
+    "original": [
+      "After you've distributed the gold, prepare the next round as described under Setup above: reshuffle the dwarf cards and deal them out, place the start and goal cards to begin the tunnel network as before, and shuffle all path and action cards, including the 10 you removed before the last round. Put aside the top 10 cards of the deck again and deal 6 new cards to each player. Of course, you'll all keep the gold you won in the last round.",
+      "The player to the left of the one who played the last card of the preceding round starts the new round."
+    ]
+  },
+  {
+    "id": "campeonato",
+    "kind": "rule",
+    "set": "campeonato",
+    "name": "Cartas del Campeonato",
+    "alias": "Saboteur World Championships 2016–2023",
+    "page": 18,
+    "summary": "Se barajan en el mazo y se juegan como acciones; el veto, como reacción.",
+    "text": [
+      "Desde el Campeonato del Mundo de 2016, cada participante recibe una carta especial cada año. Se pueden usar solas o combinadas con el juego base y con Saboteur 2, salvo la de 2016 (enano codicioso), que solo va con el juego base.",
+      "Todas las demás son cartas de acción: barájalas en el mazo de caminos y acciones al preparar y juégalas como siempre (excepto el veto). Tras resolverlas, van al descarte."
+    ],
+    "original": [
+      "Since the Saboteur World Championships in 2016, all participants in the tournament have received a special card for the game each year. These special cards can be used on their own or in any combination with the Saboteur base game and the Saboteur 2 expansion (with the exception of the one from 2016, as noted below).",
+      "All other special cards are action cards. If you want to use them, shuffle them into the deck of path and action cards during setup, and play them as usual (exception: the veto card). Once you've carried out their actions, these cards go on the discard pile."
+    ],
+    "image": "assets/cards/veto.webp"
+  }
+]

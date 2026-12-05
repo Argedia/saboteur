@@ -1,0 +1,126 @@
+/* Cartas: the groups, the card tiles and the search. */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 8px;
+}
+.card-tile {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--paper-light);
+  text-align: left;
+}
+.card-tile > img {
+  flex-shrink: 0;
+  object-fit: contain;
+}
+.card-tile img.art-card {
+  width: 56px;
+  height: 82px;
+}
+/* The fans of base action cards are wider than tall. */
+.card-tile img[src*="sabotaje"],
+.card-tile img[src*="reparacion"] {
+  width: 82px;
+}
+.card-tile img[src*="vestuario"],
+.card-tile img[src*="fiesta"],
+.card-tile img[src*="peaje"] {
+  width: 82px;
+}
+.card-tile img.art-round {
+  width: 62px;
+  height: 62px;
+}
+.card-tile > span {
+  min-width: 0;
+}
+.card-tile strong {
+  display: block;
+  font-size: 16px;
+  line-height: 1.4;
+  color: var(--accent);
+}
+.card-tile small {
+  display: block;
+  margin: 5px 0;
+}
+.card-tile > span > span:last-child {
+  display: block;
+  font-size: 14px;
+  color: var(--text-soft);
+  line-height: 1.55;
+}
+.picker-group + .card-grid,
+.picker-group + .rule-results {
+  margin-top: 8px;
+}
+.board-panel > h2.visually-hidden + .card-grid {
+  margin-top: 0;
+}
+.board-panel > h2.visually-hidden + .picker-group {
+  margin-top: 0;
+}
+.rule-results {
+  background: var(--paper-light);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 2px 14px;
+}
+.tab-svg {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+}
+/* No group chosen: every group, one after another. */
+.cards-group + .cards-group {
+  margin-top: 30px;
+}
+.cards-group > .banner + .picker-group {
+  margin-top: 0;
+}
+.card-tile:active {
+  background: var(--tint);
+}
+@media (max-width: 760px) {
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 560px) {
+  /* Phones: one row of tabs that scrolls sideways; the next tab peeks out at
+     the edge. */
+  .cards-tabs {
+    display: flex;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x proximity;
+    scroll-padding: 0 4px;
+    scrollbar-width: none;
+  }
+  .cards-tabs::-webkit-scrollbar {
+    display: none;
+  }
+  .cards-tabs .board-tab {
+    flex: 0 0 calc((100% - 12px) / 3.4);
+    min-width: 80px;
+    min-height: 60px;
+    padding: 6px 10px;
+    scroll-snap-align: start;
+  }
+  .card-tile {
+    padding: 10px 12px;
+  }
+}
+@media (hover: hover) {
+  .card-tile:hover {
+    border-color: var(--accent);
+  }
+}

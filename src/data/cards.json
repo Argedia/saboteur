@@ -1,0 +1,1007 @@
+[
+  {
+    "id": "buscador",
+    "kind": "role",
+    "set": "base",
+    "name": "Buscador de oro",
+    "alias": "Gold Miner",
+    "count": "7",
+    "image": "assets/cards/buscador.webp",
+    "page": 4,
+    "summary": "Quiere un camino sin cortes del inicio al destino con el oro.",
+    "text": [
+      "Como buscador de oro intentas crear una conexión sin interrupciones entre la carta de inicio y la carta de destino con el tesoro.",
+      "Si se llega al oro, ganan los buscadores aunque el camino lo haya completado un saboteador. Se roban tantas cartas de oro como buscadores haya; quien llegó al oro las toma todas, elige una y pasa el resto en sentido antihorario."
+    ],
+    "original": [
+      "As a Gold Miner, you try to create an unbroken connection between the start card and the goal card with the golden treasure.",
+      "The Gold Miners win if an unbroken path from the start card to the goal card with the gold was created. Draw as many cards from the gold card deck, face down, as there were Gold Miners in this round, e.g., 5 gold cards for 5 Gold Miners. The Gold Miner player who reached the goal card with the gold takes all of them, picks one, and passes the rest to the next player in a counterclockwise direction."
+    ]
+  },
+  {
+    "id": "saboteador",
+    "kind": "role",
+    "set": "base",
+    "name": "Saboteador",
+    "alias": "Saboteur",
+    "count": "4 · 3 en Saboteur 2",
+    "image": "assets/cards/saboteador.webp",
+    "page": 4,
+    "summary": "Impide que se llegue al oro sin que se note demasiado.",
+    "text": [
+      "Como saboteador, tu objetivo es impedir que se llegue al oro. No actúes de forma demasiado evidente o los demás podrán frenar tus planes.",
+      "Los saboteadores ganan si la ronda termina sin que nadie haya alcanzado el destino con el oro. En el juego base: con 1 saboteador recibe cartas de oro por 4 pepitas; con 2 o 3, cada uno recibe 3; con 4, cada uno recibe 2.",
+      "En Saboteur 2 hay 3 saboteadores entre las 15 cartas de enano; el oro se reparte según la tabla del tesoro."
+    ],
+    "original": [
+      "As a Saboteur, your goal is to prevent this. Make sure you don't act too obviously, though, or the other players will be able to stop your plans!",
+      "The Saboteurs win if the round ends and no one has reached the goal card with the gold. If there is only 1 Saboteur in the round, they receive gold cards worth 4 nuggets. If there are 2 or 3, they each receive gold cards worth 3 nuggets, and if there are 4, they each get 2 nuggets.",
+      "Also in the game are the Saboteurs (3x) that you know already. They win if there is no connection to the golden treasure at the end of the round, as usual."
+    ]
+  },
+  {
+    "id": "buscador-azul",
+    "kind": "role",
+    "set": "s2",
+    "name": "Buscador azul",
+    "alias": "Blue Gold Miner",
+    "count": "4",
+    "image": "assets/cards/buscador-azul.webp",
+    "page": 10,
+    "summary": "Gana si su equipo llega al oro sin una puerta verde en el camino.",
+    "text": [
+      "Los equipos azul y verde quieren llegar al tesoro, pero compiten entre sí.",
+      "Ganas si tu propio equipo crea la conexión con el tesoro y el camino no está cortado por una puerta del otro color.",
+      "Ganan ambos equipos si la conexión la crea el jefe, el aprovechado, un geólogo o un saboteador y no hay una puerta en el camino.",
+      "Caso especial: un equipo también gana si el otro equipo crea la conexión pero, para ese equipo, el camino está cortado por una puerta."
+    ],
+    "original": [
+      "Both teams want to reach the golden treasure, but they compete with each other.",
+      "As a Gold Miner, you win if your own team creates the connection to the treasure and the way there isn't blocked by a door (see New Path Cards: Path with Door).",
+      "Both teams win if the Boss, the Profiteer, a Geologist, or a Saboteur has created the connection to the treasure and the way there isn't blocked by a door.",
+      "SPECIAL CASE: A team also wins if the other team has created the connection to the treasure, but the way for that team is blocked by a door."
+    ]
+  },
+  {
+    "id": "buscador-verde",
+    "kind": "role",
+    "set": "s2",
+    "name": "Buscador verde",
+    "alias": "Green Gold Miner",
+    "count": "4",
+    "image": "assets/cards/buscador-verde.webp",
+    "page": 10,
+    "summary": "Gana si su equipo llega al oro sin una puerta azul en el camino.",
+    "text": [
+      "Los equipos azul y verde quieren llegar al tesoro, pero compiten entre sí.",
+      "Ganas si tu propio equipo crea la conexión con el tesoro y el camino no está cortado por una puerta del otro color.",
+      "Ganan ambos equipos si la conexión la crea el jefe, el aprovechado, un geólogo o un saboteador y no hay una puerta en el camino.",
+      "Caso especial: un equipo también gana si el otro equipo crea la conexión pero, para ese equipo, el camino está cortado por una puerta."
+    ],
+    "original": [
+      "Both teams want to reach the golden treasure, but they compete with each other.",
+      "As a Gold Miner, you win if your own team creates the connection to the treasure and the way there isn't blocked by a door (see New Path Cards: Path with Door).",
+      "Both teams win if the Boss, the Profiteer, a Geologist, or a Saboteur has created the connection to the treasure and the way there isn't blocked by a door.",
+      "SPECIAL CASE: A team also wins if the other team has created the connection to the treasure, but the way for that team is blocked by a door."
+    ]
+  },
+  {
+    "id": "jefe",
+    "kind": "role",
+    "set": "s2",
+    "name": "Jefe",
+    "alias": "Boss",
+    "count": "1",
+    "image": "assets/cards/jefe.webp",
+    "page": 11,
+    "summary": "Gana con cualquier equipo de buscadores, pero cobra 1 de oro menos.",
+    "text": [
+      "Construyes caminos para los buscadores azules y verdes. Si gana uno de los equipos o los dos, ganas con ellos. Al repartir el tesoro, siempre recibes 1 de oro menos.",
+      "Ganas en solitario si se creó la conexión con el tesoro pero ningún equipo puede llegar por las puertas correspondientes y no hay aprovechado en la partida. En ese caso recibes 4 de oro.",
+      "Las puertas no te cortan el paso."
+    ],
+    "original": [
+      "You build pathways for both the blue and the green Gold Miners. If one or both of these teams win, you win with them. However, when the treasure is distributed, you always get 1 gold less.",
+      "As the Boss, you win by yourself if the connection to the treasure was created but neither team can get to it due to the corresponding doors and there is no Profiteer in the game. In this case, you get 4 gold.",
+      "The Boss, the Profiteer, and the Geologists can pass through any door unhindered."
+    ]
+  },
+  {
+    "id": "aprovechado",
+    "kind": "role",
+    "set": "s2",
+    "name": "Aprovechado",
+    "alias": "Profiteer",
+    "count": "1",
+    "image": "assets/cards/aprovechado.webp",
+    "page": 11,
+    "summary": "Siempre gana con el bando ganador, pero cobra 2 de oro menos.",
+    "text": [
+      "Siempre estás con el grupo ganador, sean los buscadores o los saboteadores. Al repartir el tesoro, siempre recibes 2 de oro menos.",
+      "Ganas en solitario si se creó la conexión con el tesoro pero ningún equipo puede llegar por las puertas correspondientes y no hay jefe en la partida. En ese caso recibes 3 de oro.",
+      "También ganas en solitario si la ronda termina sin conexión con el tesoro y no hay saboteadores en la partida. También recibes 3 de oro.",
+      "Las puertas no te cortan el paso."
+    ],
+    "original": [
+      "You're always with the winning group, whether it's the Gold Miners or the Saboteurs who reach their goal. However, when the treasure is distributed, you always get 2 gold less.",
+      "As the Profiteer, you win by yourself if the connection to the treasure was created but neither team can get to it due to the corresponding doors and there is no Boss in the game. In this case, you get 3 gold.",
+      "You also win by yourself if the round ends without a connection to the treasure and there are no Saboteurs in the game. In this case, also, you get 3 gold.",
+      "The Boss, the Profiteer, and the Geologists can pass through any door unhindered."
+    ]
+  },
+  {
+    "id": "geologo",
+    "kind": "role",
+    "set": "s2",
+    "name": "Geólogo",
+    "alias": "Geologist",
+    "count": "2",
+    "image": "assets/cards/geologo.webp",
+    "page": 11,
+    "summary": "Cobra 1 de oro por cada cristal visible al final de la ronda.",
+    "text": [
+      "No te importa el tesoro; solo te interesan los cristales. Al final de la ronda recibes tanto oro como cristales visibles haya en la red de túneles.",
+      "Si hay 2 geólogos en la partida, se reparten el oro. Si el número de pepitas es impar, se redondea hacia abajo.",
+      "Las puertas no te cortan el paso."
+    ],
+    "original": [
+      "You don't care about the golden treasure; you're only interested in glittering crystals. At the end of the round, you get as much gold as there are visible crystals in the tunnel network.",
+      "If there are 2 Geologists in the game, they split the gold. If the number of nuggets is odd, round down.",
+      "The Boss, the Profiteer, and the Geologists can pass through any door unhindered."
+    ]
+  },
+  {
+    "id": "enano-codicioso",
+    "kind": "role",
+    "set": "campeonato",
+    "year": 2016,
+    "name": "Enano codicioso",
+    "alias": "Greedy Dwarf",
+    "count": "2",
+    "image": "assets/cards/enano-codicioso.webp",
+    "page": 18,
+    "summary": "Solo gana si él mismo conecta el inicio con el oro: 4 de oro.",
+    "text": [
+      "Solo se combina con el juego base. Al preparar, sustituye a 1 de los buscadores de oro por el enano codicioso y reparte las cartas de enano como siempre.",
+      "Si eres el enano codicioso, solo ganas la ronda si fuiste tú quien creó la conexión entre la carta de inicio y el oro. En ese caso recibes 4 de oro. Si no, te quedas sin nada esta ronda.",
+      "El segundo enano codicioso solo se usa en la variante de torneo."
+    ],
+    "original": [
+      "You can only combine the Greedy Dwarf with the Saboteur base game. During setup, replace 1 of the Gold Miners with the Greedy Dwarf. Then give 1 dwarf card to each player as usual. The rest of setup and gameplay remains unaffected.",
+      "If you are the Greedy Dwarf, you only win the round if it was you who created the connection from the start card to the gold. In this case, you receive 4 gold. Otherwise, you remain empty-handed for this round.",
+      "Note: You'll only need the second Greedy Dwarf if you're playing the tournament variant (see page 26)."
+    ]
+  },
+  {
+    "id": "inicio",
+    "kind": "path",
+    "set": "base",
+    "name": "Carta de inicio",
+    "alias": "Start Card",
+    "count": "1",
+    "image": "assets/cards/inicio.webp",
+    "page": 5,
+    "summary": "Escalera a ambos lados. Todo camino nuevo debe estar conectado a ella.",
+    "text": [
+      "Sepárala de las demás cartas de camino: es la que tiene una escalera a ambos lados.",
+      "Se coloca a 7 cartas de distancia de la carta de destino central. Toda carta de camino nueva debe tener una conexión sin interrupciones con la carta de inicio. El derrumbe no puede retirarla."
+    ],
+    "original": [
+      "Separate the start card (ladder on both sides) and the 3 goal cards (brown back) from the other path cards.",
+      "Important: A newly placed path card must always have an unbroken connection with the start card.",
+      "Note: You can't remove the start card or any of the goal cards with a rockfall."
+    ]
+  },
+  {
+    "id": "destinos",
+    "kind": "path",
+    "set": "base",
+    "name": "Cartas de destino",
+    "alias": "Goal Cards",
+    "count": "3",
+    "image": "assets/cards/destino-oro.webp",
+    "page": 8,
+    "summary": "Dorso marrón: una tiene el oro y dos tienen piedra.",
+    "text": [
+      "Una de las tres cartas de destino tiene el tesoro; las otras dos muestran una piedra negra. Se barajan y se colocan boca abajo según el esquema de preparación.",
+      "Si juegas una carta de camino que llega a un destino y crea un túnel sin interrupciones desde el inicio, revela el destino. Si es el oro, la ronda termina. Si es piedra, la ronda sigue: el destino se queda en su sitio y se gira para que sus caminos encajen.",
+      "En casos raros no todos los caminos de un destino encajan: se acepta como excepción, solo para cartas de destino."
+    ],
+    "original": [
+      "One of the goal cards has the golden treasure on its front, the other two each show a black rock. Shuffle the goal cards and place them on the table with the start card as shown below.",
+      "If you play a path card that both reaches one of the goal cards and has created an unbroken tunnel from the start card to that goal card, reveal the goal card. If it shows the gold, the round ends. If it shows a black rock, the round continues. The goal card remains in its position so that the paths on all its sides match up again.",
+      "Note: In rare cases, not all paths on a goal card may match up. As an exception, that's okay, but only for a goal card."
+    ]
+  },
+  {
+    "id": "puente",
+    "kind": "path",
+    "set": "s2",
+    "name": "Puente",
+    "alias": "The Bridge",
+    "count": "2",
+    "image": "assets/cards/puente.webp",
+    "page": 13,
+    "summary": "Dos caminos que se cruzan sin conectarse: no se puede girar.",
+    "text": [
+      "Los 2 caminos que se cruzan en esta carta no están conectados entre sí, así que aquí no se puede girar.",
+      "Colócalo de modo que al menos 1 de los 2 caminos esté conectado con la carta de inicio."
+    ],
+    "original": [
+      "The 2 paths that cross on this card are not connected to each other, so you can't make a turn here. Place the bridge into the tunnel network so that at least 1 of the 2 paths is connected to the start card."
+    ]
+  },
+  {
+    "id": "doble-curva",
+    "kind": "path",
+    "set": "s2",
+    "name": "Doble curva",
+    "alias": "The Double Bend",
+    "count": "2",
+    "image": "assets/cards/doble-curva.webp",
+    "page": 13,
+    "summary": "Dos curvas que no se conectan entre sí.",
+    "text": [
+      "Los 2 caminos de esta carta no están conectados.",
+      "Colócala de modo que al menos 1 de los 2 caminos esté conectado con la carta de inicio."
+    ],
+    "original": [
+      "The 2 paths on this card are not connected. Place the double bend into the tunnel network so that at least 1 of the 2 paths is connected to the start card."
+    ]
+  },
+  {
+    "id": "escalera",
+    "kind": "path",
+    "set": "s2",
+    "name": "Camino con escalera",
+    "alias": "Path with Ladder",
+    "count": "4",
+    "image": "assets/cards/escalera.webp",
+    "page": 13,
+    "summary": "Conecta directamente con el inicio y con las demás escaleras.",
+    "text": [
+      "La escalera es una conexión directa con la carta de inicio y con todas las demás cartas con escalera.",
+      "Colócala junto a cualquier otra carta de camino, pero no junto a una carta de destino. No necesita estar conectada al inicio de ninguna otra forma."
+    ],
+    "original": [
+      "The ladder is a direct connection both to the start card and to all other cards with a ladder. Place the ladder next to any other path card, but not next to a goal card.",
+      "Note: When you play the ladder, it doesn't have to be connected to the start card in any other way."
+    ]
+  },
+  {
+    "id": "puerta",
+    "kind": "path",
+    "set": "s2",
+    "name": "Camino con puerta",
+    "alias": "Path with Door",
+    "count": "3 de cada color",
+    "image": "assets/cards/puerta.webp",
+    "page": 13,
+    "summary": "Corta el paso a los buscadores del otro color.",
+    "text": [
+      "Las puertas cortan el paso a los buscadores del otro color. Al final de la ronda, las puertas azules solo se abren para los buscadores azules y las verdes solo para los verdes.",
+      "El jefe, el aprovechado y los geólogos pasan por cualquier puerta sin problema."
+    ],
+    "original": [
+      "Doors block the way for Gold Miners of the other color. At the end of the round, blue doors are only open to blue Gold Miners, and green doors can only be opened by green Gold Miners. The Boss, the Profiteer, and the Geologists can pass through any door unhindered."
+    ]
+  },
+  {
+    "id": "cristales",
+    "kind": "path",
+    "set": "s2",
+    "name": "Cristales",
+    "alias": "Crystals",
+    "image": "assets/cards/cristal.webp",
+    "page": 13,
+    "summary": "Algunos caminos los muestran. Solo cuentan para los geólogos.",
+    "text": [
+      "Algunas cartas de camino muestran cristales. No afectan a la red de túneles; solo importan a los geólogos, que cobran 1 de oro por cristal visible al final de la ronda."
+    ],
+    "original": [
+      "Some path cards show crystals. These don't affect the network of tunnels; they only matter to geologists."
+    ]
+  },
+  {
+    "id": "sabotaje",
+    "kind": "action",
+    "set": "base",
+    "name": "Sabotaje",
+    "alias": "Sabotage (broken tools)",
+    "image": "assets/cards/sabotaje.webp",
+    "page": 7,
+    "summary": "Pico, vagoneta o farol roto: quien lo tiene delante no juega caminos.",
+    "text": [
+      "Las cartas de sabotaje (símbolo rojo) se colocan boca arriba delante de otro jugador. Si al empezar tu turno tienes una delante, no puedes jugar cartas de camino: solo una carta de acción o pasar.",
+      "Un jugador puede tener más de una carta de sabotaje delante, pero nunca dos del mismo tipo."
+    ],
+    "original": [
+      "Sabotage cards (red symbol) go in front of other players, face up. If you have one of these cards in front of you at the start of your turn, you can't play a path card this turn. Instead, you can only play an action card or pass.",
+      "Note: A player can have more than 1 sabotage card in front of them, but never more than 1 of the same kind."
+    ]
+  },
+  {
+    "id": "reparacion",
+    "kind": "action",
+    "set": "base",
+    "name": "Reparación",
+    "alias": "Repair",
+    "image": "assets/cards/reparacion.webp",
+    "page": 7,
+    "summary": "Quita 1 sabotaje con el mismo símbolo, tuyo o de otro jugador.",
+    "text": [
+      "Las cartas de reparación (símbolo verde) retiran 1 carta de sabotaje con el mismo símbolo, de delante de ti o de otro jugador. Ambas cartas van al descarte.",
+      "No se puede jugar una reparación por adelantado para proteger a alguien: la carta de sabotaje debe estar boca arriba en la mesa."
+    ],
+    "original": [
+      "Repair cards (green symbol) remove 1 sabotage card with the matching symbol from in front of you or another player when you play them. Place both cards on the discard pile.",
+      "Note: You can't play repair cards in front of a player to protect them preemptively. The sabotage card you want to remove must be face up on the table when you play your repair card."
+    ]
+  },
+  {
+    "id": "reparacion-doble",
+    "kind": "action",
+    "set": "base",
+    "name": "Reparación doble",
+    "alias": "Repair (2 symbols)",
+    "image": "assets/cards/reparacion-doble.webp",
+    "page": 7,
+    "summary": "Dos símbolos, pero quita 1 solo sabotaje que coincida.",
+    "text": [
+      "Las reparaciones con 2 símbolos retiran 1 carta de sabotaje que coincida con uno de ellos, no 2. Ambas cartas van al descarte."
+    ],
+    "original": [
+      "You can play repair cards with 2 symbols to remove 1 matching sabotage card, not 2. Again, both cards go on the discard pile."
+    ]
+  },
+  {
+    "id": "derrumbe",
+    "kind": "action",
+    "set": "base",
+    "name": "Derrumbe",
+    "alias": "Rockfall",
+    "image": "assets/cards/derrumbe.webp",
+    "page": 7,
+    "summary": "Retira 1 carta de camino de la red (ni inicio ni destinos).",
+    "text": [
+      "Retira inmediatamente 1 carta de camino de la red de túneles. Pon la carta retirada y el derrumbe en el descarte. El hueco puede volver a llenarse con una carta que encaje.",
+      "No se puede retirar la carta de inicio ni ninguna carta de destino.",
+      "Con los cofres del tesoro, también puedes retirar una carta de camino boca abajo; en ese caso retiras también el cofre que tiene debajo."
+    ],
+    "original": [
+      "When you play a rockfall, remove 1 path card of your choice from the tunnel network immediately. Place the card you've removed and the rockfall on the discard pile. The resulting gap can be refilled with a matching card as the game continues.",
+      "Note: You can't remove the start card or any of the goal cards with a rockfall.",
+      "Rockfall: If you play a Rockfall, you may either remove a revealed or a face-down path card. If you remove a face-down path card this way, you also remove the treasure chest beneath it."
+    ]
+  },
+  {
+    "id": "mapa",
+    "kind": "action",
+    "set": "base",
+    "name": "Mapa del tesoro",
+    "alias": "Treasure Map",
+    "image": "assets/cards/mapa.webp",
+    "page": 7,
+    "summary": "Mira en secreto 1 carta de destino y déjala donde estaba.",
+    "text": [
+      "Elige 1 de las cartas de destino boca abajo, mírala en secreto y vuelve a dejarla exactamente donde estaba, sin que los demás la vean. Después, pon el mapa en el descarte.",
+      "Con los cofres del tesoro, en lugar de un destino puedes mirar en secreto un cofre y su carta de camino, y volver a dejarlos boca abajo."
+    ],
+    "original": [
+      "When you play a treasure map, pick 1 of the face-down goal cards, look at it in secret, and put it back exactly where you took it from. Take care not to let the other players see what's on the card. Then, put the treasure map on the discard pile.",
+      "Treasure Map: If you play a Treasure Map, you may look at a treasure chest and the corresponding path card in secret instead of a goal card. Then, return both cards back to their original position, face down."
+    ]
+  },
+  {
+    "id": "robo",
+    "kind": "action",
+    "set": "s2",
+    "name": "Robo",
+    "alias": "Theft",
+    "count": "4",
+    "image": "assets/cards/robo.webp",
+    "page": 14,
+    "summary": "Al final de la ronda, quitas 1 de oro a otro jugador.",
+    "text": [
+      "Pon la carta de robo boca arriba delante de ti. Al final de la ronda, después de repartir el tesoro, roba una pieza de 1 de oro a otro jugador.",
+      "No puedes robar si al final de la ronda estás atrapado. Si varios tienen robo, empieza quien jugó el último y siguen los demás en sentido horario."
+    ],
+    "original": [
+      "Place the theft card face up in front of yourself when you play it. At the end of the round, after the golden treasure has been distributed, steal a gold piece worth 1 gold from any 1 other player.",
+      "Note: You can't use theft at the end of the round if you've been Trapped.",
+      "Next, deal with Theft cards. If more than one of you have a theft card in front of you, start with the last player to play their Theft card. The other players follow in a clockwise direction."
+    ]
+  },
+  {
+    "id": "manos-quietas",
+    "kind": "action",
+    "set": "s2",
+    "name": "¡Manos quietas!",
+    "alias": "Hands off!",
+    "count": "3",
+    "image": "assets/cards/manos-quietas.webp",
+    "page": 14,
+    "summary": "Retira 1 carta de robo de la mesa.",
+    "text": [
+      "Retira 1 carta de robo boca arriba que elijas de la mesa. Pon ambas cartas en el descarte."
+    ],
+    "original": [
+      "Remove 1 theft card of your choice that's face up on the table. Place both cards on the discard pile."
+    ]
+  },
+  {
+    "id": "atrapado",
+    "kind": "action",
+    "set": "s2",
+    "name": "Atrapado",
+    "alias": "Trapped",
+    "count": "3",
+    "image": "assets/cards/atrapado.webp",
+    "page": 14,
+    "summary": "No juega caminos y, si sigue atrapado al final, no cobra ni roba.",
+    "text": [
+      "Pon la carta delante de otro jugador. Mientras la tengas delante, no puedes jugar cartas de camino en tu turno.",
+      "Si sigue delante de ti al final de la ronda, no recibes parte del tesoro ni puedes robar. No cuentas para el grupo ganador, sea cual sea tu carta de enano."
+    ],
+    "original": [
+      "Place the trapped card in front of any other player. When you have a trapped card in front of you, you can't play path cards on your turn. If the trapped card is still in front of you at the end of the round, you don't get a share of the treasure and you can't carry out a theft.",
+      "Note: If a player is still Trapped at the end of the round, they are not considered when it comes to distributing the treasure, no matter what dwarf card they have. They don't count towards the winning group, and they can't carry out a Theft, either."
+    ]
+  },
+  {
+    "id": "libertad",
+    "kind": "action",
+    "set": "s2",
+    "name": "Libertad",
+    "alias": "Freedom",
+    "count": "4",
+    "image": "assets/cards/libertad.webp",
+    "page": 14,
+    "summary": "Retira 1 carta de atrapado de la mesa.",
+    "text": [
+      "Retira 1 carta de atrapado boca arriba que elijas de la mesa. Pon ambas cartas en el descarte."
+    ],
+    "original": [
+      "Remove a trapped card of your choice that's face up on the table. Place both cards on the discard pile."
+    ]
+  },
+  {
+    "id": "inspeccion",
+    "kind": "action",
+    "set": "s2",
+    "name": "Inspección",
+    "alias": "Inspection",
+    "count": "2",
+    "image": "assets/cards/inspeccion.webp",
+    "page": 14,
+    "summary": "Mira en secreto la carta de enano de otro jugador.",
+    "text": [
+      "Mira en secreto la carta de enano del jugador que elijas. Después, descarta la inspección."
+    ],
+    "original": [
+      "Look at the dwarf card of another player of your choice in secret. Then, discard the inspection card."
+    ]
+  },
+  {
+    "id": "cambio-sombrero",
+    "kind": "action",
+    "set": "s2",
+    "name": "Cambio de sombrero",
+    "alias": "Change Hats",
+    "count": "2",
+    "image": "assets/cards/cambio-sombrero.webp",
+    "page": 15,
+    "summary": "Un jugador (tú incluido) cambia su carta de enano por una nueva.",
+    "text": [
+      "Elige a 1 jugador, tú incluido. Debe cambiar su carta de enano por una nueva: roba la primera del mazo de enanos sin usar y pone la antigua debajo del mazo. Después, descarta el cambio de sombrero."
+    ],
+    "original": [
+      "Pick any 1 player including yourself. This player must swap their dwarf card for a new one by drawing the top card from the deck of unused dwarf cards and pushing their former card under the deck. Then, discard the change hats card."
+    ]
+  },
+  {
+    "id": "cambio-manos",
+    "kind": "action",
+    "set": "s2",
+    "name": "Cambio de manos",
+    "alias": "Swap Hands",
+    "count": "2",
+    "image": "assets/cards/cambio-manos.webp",
+    "page": 15,
+    "summary": "Intercambias toda tu mano con otro jugador.",
+    "text": [
+      "Elige a otro jugador e intercambia con él toda tu mano. Da igual cuántas cartas tenga cada uno. Después, descarta el cambio de manos.",
+      "El otro jugador roba 1 carta al final de tu turno."
+    ],
+    "original": [
+      "Pick 1 other player and swap all of your hand of cards with them. The number of cards you each have is irrelevant. Then, discard the swap hands card. The other player draws 1 card at the end of your turn."
+    ]
+  },
+  {
+    "id": "cambio-destinos",
+    "kind": "special",
+    "set": "campeonato",
+    "year": 2017,
+    "name": "Cambio de destinos",
+    "alias": "Goal Card Swap",
+    "image": "assets/cards/cambio-destinos.webp",
+    "page": 18,
+    "summary": "Toma 2 destinos boca abajo sin mirarlos y decide si los intercambias.",
+    "text": [
+      "Toma 2 cartas de destino boca abajo sin mirar su cara. Decide si las intercambias o no y vuelve a colocarlas."
+    ],
+    "original": [
+      "Pick 2 face-down goal cards and take them without looking at their fronts. Decide whether you want to swap the 2 cards or not, then put them back."
+    ]
+  },
+  {
+    "id": "filon",
+    "kind": "special",
+    "set": "campeonato",
+    "year": 2018,
+    "name": "Filón",
+    "alias": "Treasure Trove",
+    "image": "assets/cards/filon.webp",
+    "page": 19,
+    "summary": "En vez de robar, mira las 5 primeras del descarte y quédate 1.",
+    "text": [
+      "En lugar de robar del mazo, toma las 5 primeras cartas del descarte. Míralas, quédate 1 en la mano y devuelve las demás al descarte boca abajo.",
+      "Si hay menos de 5 cartas en el descarte, tómalas todas y elige 1."
+    ],
+    "original": [
+      "Instead of drawing a card from the draw deck, take the top 5 cards from the discard pile. Look at the cards, take 1 of them into your hand and return the remaining cards to the discard pile, face down.",
+      "Note: If there are fewer than 5 cards in the discard pile, take all there are and pick 1 of them."
+    ]
+  },
+  {
+    "id": "veto",
+    "kind": "special",
+    "set": "campeonato",
+    "year": 2019,
+    "name": "Veto",
+    "alias": "Veto",
+    "image": "assets/cards/veto.webp",
+    "page": 19,
+    "summary": "En el turno de otro, anula la carta de camino o acción que acaba de jugar.",
+    "text": [
+      "Juega el veto durante el turno de otro jugador, como reacción a la carta de camino o de acción que acaba de jugar. Retira esa carta antes de que tenga efecto y ponla en el descarte junto con el veto.",
+      "Después, el otro jugador roba una carta (y termina su turno) y luego robas tú."
+    ],
+    "original": [
+      "Play the veto during another player's turn as a reaction to the path or action card they've just played. Remove the other player's card before it takes effect and place it on the discard pile along with the veto card. Next, the other player draws a card from the draw deck (ending their turn), then you do so yourself."
+    ]
+  },
+  {
+    "id": "cambio-sentido",
+    "kind": "special",
+    "set": "campeonato",
+    "year": 2020,
+    "name": "Cambio de sentido",
+    "alias": "Change of Direction",
+    "image": "assets/cards/cambio-sentido.webp",
+    "page": 19,
+    "summary": "El orden de turno se invierte durante el resto de la ronda.",
+    "text": [
+      "A partir de ahora, el orden de turno se invierte durante el resto de la ronda: si se jugaba en sentido horario, pasa a antihorario, y al revés.",
+      "En el juego base, el reparto de las cartas de oro también sigue el sentido cambiado."
+    ],
+    "original": [
+      "Starting immediately, the turn order is reversed for the rest of the round. If you've played in a clockwise direction up to now, you're now going counterclockwise, and vice versa.",
+      "In the base game, you'll also consider the changed direction when you're distributing the gold cards."
+    ]
+  },
+  {
+    "id": "maestro-artesano",
+    "kind": "special",
+    "set": "campeonato",
+    "year": 2021,
+    "name": "Maestro artesano",
+    "alias": "Master Crafter",
+    "image": "assets/cards/maestro-artesano.webp",
+    "page": 19,
+    "summary": "Reparación con 3 símbolos: quita 1 sabotaje cualquiera.",
+    "text": [
+      "Es una carta de reparación con 3 símbolos. Retira 1 carta de sabotaje (pico, vagoneta o farol roto). Pon el sabotaje retirado y el maestro artesano en el descarte."
+    ],
+    "original": [
+      "The master crafter is a repair card with 3 symbols. Use it to remove 1 sabotage card (broken axe, broken cart, or broken lantern). Place the removed sabotage card and the master crafter on the discard pile."
+    ]
+  },
+  {
+    "id": "explorador",
+    "kind": "special",
+    "set": "campeonato",
+    "year": 2022,
+    "name": "Explorador",
+    "alias": "Pathfinder",
+    "image": "assets/cards/explorador.webp",
+    "page": 19,
+    "summary": "Juega 2 cartas de camino seguidas en este turno.",
+    "text": [
+      "Juega 2 cartas de camino una tras otra en este turno, con las reglas habituales.",
+      "Al final del turno robas 2 cartas, así que jugarás con 1 carta menos el resto de la ronda."
+    ],
+    "original": [
+      "Play 2 path cards one after the other this turn. Place them in the network of tunnels according to the usual rules. At the end of your turn, draw 2 cards, which means that you'll play with 1 card less for the rest of the round."
+    ]
+  },
+  {
+    "id": "desvio",
+    "kind": "special",
+    "set": "campeonato",
+    "year": 2023,
+    "name": "Desvío",
+    "alias": "Diversion",
+    "image": "assets/cards/desvio.webp",
+    "page": 19,
+    "summary": "Mueve la última carta de camino jugada a otro sitio válido.",
+    "text": [
+      "Mueve la última carta de camino jugada en la red de túneles a una nueva posición, con las reglas habituales."
+    ],
+    "original": [
+      "Move the last path card played into the network of tunnels to a new position—according to the usual rules."
+    ]
+  },
+  {
+    "id": "saco-oro",
+    "kind": "goal",
+    "set": "nuevos-destinos",
+    "name": "Saco de oro",
+    "alias": "Gold Sack",
+    "image": "assets/cards/saco-oro.webp",
+    "page": 22,
+    "summary": "Toma ya 1 o 2 piezas de oro, según la carta.",
+    "text": [
+      "Al revelarlo, toma inmediatamente 1 o 2 piezas de oro, como indica la carta. La ronda continúa."
+    ],
+    "original": [
+      "Gold Sack: Take 1 or 2 gold pieces as shown on the card immediately."
+    ]
+  },
+  {
+    "id": "dragon",
+    "kind": "goal",
+    "set": "nuevos-destinos",
+    "name": "Dragón",
+    "alias": "Dragon",
+    "image": "assets/cards/dragon.webp",
+    "page": 22,
+    "summary": "Paga ya 1 pieza de oro, si tienes alguna.",
+    "text": [
+      "Al revelarlo, paga inmediatamente 1 pieza de oro, si ya tienes alguna. La ronda continúa."
+    ],
+    "original": [
+      "Dragon: Pay 1 gold piece immediately, if you already have any."
+    ]
+  },
+  {
+    "id": "arana",
+    "kind": "goal",
+    "set": "nuevos-destinos",
+    "name": "Araña gigante",
+    "alias": "Giant Spider",
+    "image": "assets/cards/arana.webp",
+    "page": 22,
+    "summary": "La ronda termina en el acto y ganan los saboteadores.",
+    "text": [
+      "Al revelarla, la ronda termina inmediatamente y ganan los saboteadores."
+    ],
+    "original": [
+      "Giant Spider: The round ends immediately, and the Saboteurs have won."
+    ]
+  },
+  {
+    "id": "cofre-oro",
+    "kind": "chest",
+    "set": "cofres",
+    "name": "1 de oro",
+    "alias": "Take 1 gold",
+    "image": "assets/cards/cofre-oro.webp",
+    "page": 24,
+    "summary": "Toma 1 de oro de la reserva.",
+    "text": [
+      "Toma 1 de oro de la reserva.",
+      "En el juego base, toma una carta de oro con 1 pepita."
+    ],
+    "original": [
+      "Take 1 gold from the supply.",
+      "Note: If you're playing the Saboteur base game, take a gold card with 1 gold nugget."
+    ]
+  },
+  {
+    "id": "cofre-sin-mapas",
+    "kind": "chest",
+    "set": "cofres",
+    "name": "Sin mapas",
+    "alias": "No more Treasure Maps",
+    "image": "assets/cards/cofre-sin-mapas.webp",
+    "page": 24,
+    "summary": "Desde ahora nadie puede usar mapas para mirar destinos.",
+    "text": [
+      "A partir de ahora, nadie puede usar mapas del tesoro para mirar cartas de destino boca abajo. Deja este cofre en la mesa como recordatorio."
+    ],
+    "original": [
+      "From now on, all of you can't use Treasure Maps to look at face-down goal cards any more. Leave this card on the table as a reminder."
+    ]
+  },
+  {
+    "id": "cofre-sin-robar",
+    "kind": "chest",
+    "set": "cofres",
+    "name": "Sin robar",
+    "alias": "Don't draw",
+    "image": "assets/cards/cofre-sin-robar.webp",
+    "page": 24,
+    "summary": "No robas al final de este turno: 1 carta menos el resto de la ronda.",
+    "text": [
+      "No robas carta al final de tu turno actual. Durante el resto de la ronda juegas con 1 carta menos."
+    ],
+    "original": [
+      "Don't draw a card from the draw deck at the end of your current turn. For the rest of this round, you have 1 less card to play with."
+    ]
+  },
+  {
+    "id": "cofre-carta-extra",
+    "kind": "chest",
+    "set": "cofres",
+    "name": "Carta extra",
+    "alias": "+1 card",
+    "image": "assets/cards/cofre-carta-extra.webp",
+    "page": 24,
+    "summary": "Roba 1 carta más al final del turno: 1 carta más el resto de la ronda.",
+    "text": [
+      "Roba 1 carta adicional al final de tu turno. Durante el resto de la ronda juegas con 1 carta más."
+    ],
+    "original": [
+      "Draw 1 additional card from the draw deck at the end of your turn. For the rest of this round, you have 1 more card to play with."
+    ]
+  },
+  {
+    "id": "cofre-alejar",
+    "kind": "chest",
+    "set": "cofres",
+    "name": "Alejar un destino",
+    "alias": "Push a goal card",
+    "image": "assets/cards/cofre-alejar.webp",
+    "page": 24,
+    "summary": "Aleja 1 destino boca abajo un espacio más del inicio.",
+    "text": [
+      "Empuja 1 carta de destino boca abajo un espacio más lejos de la carta de inicio."
+    ],
+    "original": [
+      "Push 1 face-down goal card 1 space further away from the start card."
+    ]
+  },
+  {
+    "id": "cofre-robar-mano",
+    "kind": "chest",
+    "set": "cofres",
+    "name": "Robar de una mano",
+    "alias": "Draw from a hand",
+    "image": "assets/cards/cofre-robar-mano.webp",
+    "page": 24,
+    "summary": "En vez de robar del mazo, quitas 1 carta de la mano de otro.",
+    "text": [
+      "Al final de tu turno no robas del mazo: en su lugar, roba 1 carta de la mano de otro jugador. Ese jugador juega con 1 carta menos el resto de la ronda."
+    ],
+    "original": [
+      "At the end of your turn, don't draw a card from the draw deck. Instead, draw 1 card from the hand of any other player and take it into your hand. The other player has 1 less card to play with for the rest of this round."
+    ]
+  },
+  {
+    "id": "cofre-elegir",
+    "kind": "chest",
+    "set": "cofres",
+    "name": "Elegir 1 de 3",
+    "alias": "Draw 3, keep 1",
+    "image": "assets/cards/cofre-elegir.webp",
+    "page": 25,
+    "summary": "Al final del turno roba 3, quédate 1 y descarta 2.",
+    "text": [
+      "Roba 3 cartas del mazo al final de tu turno. Míralas en secreto, quédate 1 en la mano y descarta las otras 2 boca abajo."
+    ],
+    "original": [
+      "Draw 3 cards from the draw deck at the end of your turn. Look at them in secret, take 1 of them into your hand, and discard the other 2, face down."
+    ]
+  },
+  {
+    "id": "cofre-espiar",
+    "kind": "chest",
+    "set": "cofres",
+    "name": "Espiar un enano",
+    "alias": "Look at a dwarf card",
+    "image": "assets/cards/cofre-espiar.webp",
+    "page": 25,
+    "summary": "Mira en secreto la carta de enano de otro jugador.",
+    "text": ["Mira en secreto la carta de enano de otro jugador."],
+    "original": ["Look at another player's dwarf card in secret."]
+  },
+  {
+    "id": "cofre-rebuscar",
+    "kind": "chest",
+    "set": "cofres",
+    "name": "Rebuscar en el descarte",
+    "alias": "Search the discard pile",
+    "image": "assets/cards/cofre-rebuscar.webp",
+    "page": 25,
+    "summary": "Baraja el descarte, mira 5, quédate 1 y no robes del mazo.",
+    "text": [
+      "Baraja el descarte. Roba las 5 primeras cartas y quédate 1 en la mano. Si hay menos de 5, roba las que haya.",
+      "Al final de tu turno no robas otra carta del mazo."
+    ],
+    "original": [
+      "Shuffle the discard pile. Draw the top 5 cards from it and take 1 of them in your hand. If there are less than 5 cards in the discard pile, you only draw the available ones. At the end of your turn, you don't draw another card from the draw deck."
+    ]
+  },
+  {
+    "id": "cofre-descartar",
+    "kind": "chest",
+    "set": "cofres",
+    "name": "Descartar 5",
+    "alias": "Discard 5 from the deck",
+    "image": "assets/cards/cofre-descartar.webp",
+    "page": 25,
+    "summary": "Las 5 primeras cartas del mazo van al descarte boca abajo.",
+    "text": [
+      "Roba las 5 primeras cartas del mazo y ponlas en el descarte boca abajo."
+    ],
+    "original": [
+      "Draw the top 5 cards from the draw deck and put them on the discard pile, face down."
+    ]
+  },
+  {
+    "id": "peaje",
+    "kind": "module",
+    "set": "peaje",
+    "name": "Peaje del túnel",
+    "alias": "Tunnel Toll",
+    "image": "assets/cards/peaje.webp",
+    "page": 20,
+    "summary": "Descarta 1 carta para bloquear un extremo con un enano; pasar cuesta 1 de oro.",
+    "text": [
+      "Necesitas los 2 enanos, sus 2 marcadores y las piezas de oro de Saboteur 2. Al preparar, monta los enanos en sus peanas y deja los marcadores a mano. Cada jugador toma 1 pieza de oro.",
+      "En tu turno tienes una opción más: descartar 1 carta de la mano boca abajo para poner un enano en juego. Cada enano se puede usar exactamente una vez por ronda.",
+      "Toma uno de los enanos y su marcador. Coloca el enano en el extremo abierto de un camino: lo bloquea y nadie puede poner cartas de camino ahí. Deja el marcador delante de ti. Después no robas carta: juegas con 1 carta menos el resto de la ronda.",
+      "Para poner una carta de camino donde está el enano, hay que pagar 1 de oro a quien lo puso en juego. Luego se apartan el enano y su marcador: no se pueden usar otra vez esta ronda. Puedes pedir a otro jugador que pague por ti.",
+      "En cada ronda nueva los enanos vuelven a estar disponibles. Desde la segunda ronda también se puede pagar con el oro ganado."
+    ],
+    "original": [
+      "To use it with Saboteur or Saboteur 2, you'll need the 2 dwarves, the 2 dwarf markers, and the gold pieces from Saboteur 2.",
+      "Setup: Place the dwarves in their bases and get them ready alongside the dwarf markers. Take 1 gold piece each.",
+      "Playing the Game: On your turn, you get another action to choose from: Discard any 1 card from your hand to put a dwarf in play. This action can be used exactly once per dwarf each round.",
+      "Putting a dwarf into play: Discard 1 card from your hand on the discard pile, face down. Take 1 of the 2 dwarves and the corresponding marker. Place the dwarf at the open end of a path. The dwarf blocks this path, so no player can put any path cards there. Put the dwarf marker in front of you to indicate that you've put that dwarf into play. Note: After this action, you don't draw a card from the draw deck; you'll have 1 less card to play with for the rest of this round.",
+      "Paying and removing the dwarf: If you want to place a path card in the place where the dwarf is, you must pay 1 gold to do it. Give the gold to the player who put that dwarf into play. Then, put the dwarf and its marker aside. They can't be used again this round. Note: You may ask another player to pay the gold for you.",
+      "The Next Round: Get the dwarves and their markers ready again. They're at your disposal again for the new round. Starting with the second round, you can also pay the dwarves with gold you've won in previous rounds."
+    ]
+  },
+  {
+    "id": "vestuario",
+    "kind": "module",
+    "set": "postal",
+    "name": "Vestuario",
+    "alias": "Costume Department",
+    "image": "assets/cards/vestuario.webp",
+    "page": 21,
+    "summary": "Quien lo conecta primero con el inicio cambia su carta de enano.",
+    "text": [
+      "Solo necesitas la postal de esta edición. Al preparar, coloca la postal con el Vestuario en la red de túneles como muestra el esquema: ocupa los huecos 5 y 6 de la fila central.",
+      "Si eres el primero en conectar el Vestuario con la carta de inicio, debes cambiar tu carta de enano inmediatamente: por la que se apartó al preparar (juego base) o robando la primera del mazo de enanos y poniendo la tuya debajo (Saboteur 2).",
+      "El Vestuario y la Fiesta en el túnel son las dos caras de la misma postal."
+    ],
+    "original": [
+      "To use it with Saboteur or Saboteur 2, you'll only need the postcard from this anniversary edition.",
+      "Setup: Place the postcard with the Costume Department into the network of tunnels during setup as shown.",
+      "Playing the Game: If you're the first player to connect the Costume Department with the start card, you must immediately swap out your dwarf card. Swap it to the card you put aside during setup (Saboteur) or draw the top card from the deck of remaining dwarf cards and put your old one under the deck (Saboteur 2)."
+    ]
+  },
+  {
+    "id": "fiesta",
+    "kind": "module",
+    "set": "postal",
+    "name": "Fiesta en el túnel",
+    "alias": "Tunnel Party",
+    "image": "assets/cards/fiesta.webp",
+    "page": 21,
+    "summary": "Quien la conecta primero recoge, baraja y reparte todas las cartas de enano.",
+    "text": [
+      "Solo necesitas la postal de esta edición. Al preparar, coloca la postal con la Fiesta en el túnel como muestra el esquema: dos filas por debajo de la central, bajo los huecos 4 y 5.",
+      "Si eres el primero en conectar la Fiesta con la carta de inicio, recoge las cartas de enano de todos sin mirarlas. Barájalas y vuelve a repartirlas boca abajo (cada uno puede mirar la suya). La ronda sigue con las nuevas cartas de enano.",
+      "La Fiesta en el túnel y el Vestuario son las dos caras de la misma postal."
+    ],
+    "original": [
+      "To use it with Saboteur or Saboteur 2, you'll only need the postcard from this anniversary edition.",
+      "Setup: Place the postcard with the Tunnel Party into the network of tunnels during setup as shown.",
+      "Playing the Game: If you're the first player to connect the Tunnel Party to the start card, collect all players' dwarf cards without looking at them. Shuffle them and deal them back out face down (each player may look at their own card). Continue playing the rest of the round with your new dwarf cards."
+    ]
+  },
+  {
+    "id": "nuevos-destinos",
+    "kind": "module",
+    "set": "nuevos-destinos",
+    "name": "Nuevos destinos",
+    "alias": "New Goals",
+    "image": "assets/sets/nuevos-destinos.webp",
+    "page": 22,
+    "summary": "5 destinos en lugar de 3: oro, saco de oro, dragón o araña gigante.",
+    "text": [
+      "Necesitas las 8 cartas de destino nuevas y las piezas de oro de Saboteur 2.",
+      "Sustituyen a los destinos habituales. Toma el destino con oro y 4 al azar de los otros 7. Baraja las 5 y colócalas como muestra el esquema. Aparta los 3 restantes: los necesitarás en la siguiente ronda.",
+      "Al llegar a un destino, revélalo como siempre, colócalo para que encaje y aplica su efecto: saco de oro, dragón, araña gigante, piedra (sin efecto) u oro (la ronda termina y ganan los buscadores).",
+      "Si una carta nueva conecta el inicio con 2 destinos boca abajo a la vez, revela uno, aplica su efecto y luego revela el otro. Tú eliges el orden.",
+      "En cada ronda nueva, toma los 8 destinos y prepara de nuevo como se ha descrito."
+    ],
+    "original": [
+      "To use New Goals with Saboteur or Saboteur 2, you'll need the 8 new goal cards and the gold pieces from Saboteur 2.",
+      "Setup: Replace the usual goal cards in the Saboteur base game with the 8 new ones. Take the goal card with gold and 4 random of the remaining 7 goal cards. Shuffle all 5 cards and prepare the setup as shown. Put aside the remaining 3 goal cards; you'll need them for the next round.",
+      "Playing the Game: When you reach one of the goal cards, reveal it as usual and add it to the tunnel network so it matches up. Then carry out the effect that's shown on the card. On other goal cards, you'll find the black rocks (no effect) you already know and the gold (the round ends and the Gold Miners win).",
+      "Note: If you place a new path card that connects the start card to 2 face-down goal cards at the same time, reveal 1, carry out its effect, and then reveal the other. You choose the order.",
+      "The Next Round: Take all 8 goal cards and prepare the setup as described above."
+    ]
+  },
+  {
+    "id": "cofres",
+    "kind": "module",
+    "set": "cofres",
+    "name": "Cofres del tesoro",
+    "alias": "Treasure Chests",
+    "image": "assets/sets/cofres.webp",
+    "page": 23,
+    "summary": "4 cofres ocultos bajo caminos boca abajo; se abren al conectarlos.",
+    "text": [
+      "Necesitas las 17 cartas de esta mini expansión: 7 cartas de camino (dorso oscuro) y 10 cofres (dorso oscuro con cofre).",
+      "Baraja por separado los caminos y los cofres. Coloca 4 cofres boca abajo en la red de túneles y tapa cada uno con un camino boca abajo. Puedes ponerlos donde quieras, pero no adyacentes entre sí. Aparta los 6 cofres y 3 caminos restantes para la siguiente ronda.",
+      "Cuando conectas un camino boca abajo con la carta de inicio, tómalo junto con el cofre de debajo. Deja el cofre boca abajo delante de ti. Revela el camino y devuélvelo a su sitio haciendo que encaje por todos sus lados. Después revela el cofre, aplica su efecto y apártalo.",
+      "El derrumbe puede retirar un camino boca abajo (y su cofre). El mapa puede mirar un cofre y su camino en lugar de un destino."
+    ],
+    "original": [
+      "To use Treasure Chests with Saboteur or Saboteur 2, you'll need the 17 special cards in this mini expansion.",
+      "Setup: Shuffle the 7 path cards (dark back) and the 10 treasure chests (dark back with treasure chest) separately. Place 4 treasure chests in the network of tunnels during setup, face down. Then cover each of them with a face-down path card. Put the remaining 6 treasure chests and the 3 path cards aside; you'll need them again for the next round.",
+      "Note: You can place the treasure chests into the tunnel network any way you choose, you just can't place them directly adjacent to each other.",
+      "Playing the Game: When you connect a face-down path card with the start card, take it and the treasure chest beneath it. Place the treasure chest face down in front of you for now. Reveal the path card and put it back in its original position, taking care to match up its pathways on all sides. Then, reveal the treasure chest and carry out its effect (see Treasure Chest Effects). Finally, put the treasure chest aside."
+    ]
+  },
+  {
+    "id": "enano-saboteado",
+    "kind": "module",
+    "set": "variante",
+    "name": "Enano saboteado",
+    "alias": "Sabotaged Dwarf",
+    "page": 25,
+    "summary": "Juego base: los buscadores con un sabotaje delante no cobran.",
+    "text": [
+      "Variante para el juego base, recomendada sobre todo con pocos jugadores.",
+      "Si ganan los buscadores, los que tengan una carta de sabotaje delante no reciben cartas de oro esta ronda.",
+      "Aun así, se roban tantas cartas de oro como buscadores haya y se reparten como siempre, saltándose a los jugadores con sabotajes. Así, uno o más jugadores pueden recibir más de una carta de oro.",
+      "Si todos los buscadores tienen sabotajes delante, nadie recibe oro esta ronda."
+    ],
+    "original": [
+      "This is a variant you can play with the Saboteur base game. We recommend it especially for games with a lower player count.",
+      "Distributing the Gold Cards: If the Gold Miners win, any of them who have a Sabotage Card in front of them do not receive any gold cards for this round.",
+      "Regardless, draw as many gold cards as there are Gold Miners in this round, and distribute them as usual. Skip any players with sabotage cards, though. This means that 1 or more players may receive more than 1 gold card.",
+      "Note: If all Gold Miners have sabotage cards in front of them, no one gets any gold cards this round."
+    ],
+    "image": "assets/cards/sabotaje.webp"
+  },
+  {
+    "id": "torneo",
+    "kind": "module",
+    "set": "variante",
+    "name": "Variante de torneo",
+    "alias": "Tournament Variant",
+    "page": 26,
+    "summary": "Juego base de 5 a 9: enanos codiciosos, piezas de oro y un camino central.",
+    "text": [
+      "Variante para el juego base que se usa en los torneos oficiales, con 5 a 9 jugadores. Necesitas además las piezas de oro de Saboteur 2 y los 2 enanos codiciosos del Campeonato.",
+      "Usa las piezas de oro en lugar de las cartas de oro. Cartas de enano por ronda: 5 jugadores, 1 saboteador + 3 buscadores + 1 codicioso; 6, 2 + 3 + 1; 7, 2 + 3 + 2; 8, 3 + 3 + 2; 9, 3 + 4 + 2.",
+      "Prepara como siempre y, además, roba 1 carta de camino al azar y colócala boca arriba exactamente en medio entre el inicio y el destino central. Después baraja el mazo y reparte: 6 cartas con 5 jugadores, 5 con 6–7 y 4 con 8–9.",
+      "Si ganan los buscadores, quien llegó al oro y terminó la ronda recibe 3 de oro y los demás buscadores 2 cada uno. Si gana un enano codicioso (debe haber creado él la conexión entre el oro y el inicio), recibe 4 y nadie más recibe nada. Si ganan los saboteadores, reciben 3 cada uno; con 5 jugadores solo hay 1 saboteador y, si gana, recibe 4."
+    ],
+    "original": [
+      "This is a variant you can play with the Saboteur base game. It's being used at official Saboteur tournaments for games with 5–9 players. Besides the Saboteur base game, you'll need the gold pieces from Saboteur 2 and the two 2 Greedy Dwarf World Championship Special Cards.",
+      "Setup: Instead of the gold cards, use the gold pieces from Saboteur 2. Depending on the number of players, use the following dwarf cards for each round: 5 players: 1 Saboteur + 3 Gold Miners + 1 Greedy Dwarf; 6 players: 2 Saboteurs + 3 Gold Miners + 1 Greedy Dwarf; 7 players: 2 Saboteurs + 3 Gold Miners + 2 Greedy Dwarves; 8 players: 3 Saboteurs + 3 Gold Miners + 2 Greedy Dwarves; 9 players: 3 Saboteurs + 4 Gold Miners + 2 Greedy Dwarves.",
+      "Set up the game as usual. In addition, draw 1 random path card and place it exactly in the middle between the start card and the middle goal card, face up. Then shuffle the deck of path and action cards to create the draw deck. Deal the following cards from the draw deck: 5 players: 6 cards each; 6–7 players: 5 cards each; 8–9 players: 4 cards each.",
+      "If the Gold Miners win, the player who reached the goal card with the gold and ended the round gets 3 gold. All other Gold Miners get 2 gold each. If a Greedy Dwarf wins, they get 4 gold and everyone else gets nothing. Note: To win, the Greedy Dwarf must be the player who created the connection between the gold and the start card. If the Saboteurs win, they each get 3 gold. Exception: In a 5-player game, there is only 1 Saboteur in play: if they win the round, they receive 4 gold."
+    ],
+    "image": "assets/cards/enano-codicioso.webp"
+  }
+]

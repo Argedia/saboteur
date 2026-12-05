@@ -1,0 +1,421 @@
+/* Preparar, in two steps: the form (game, players, extras) with its confirm
+   bar, then the setup of the confirmed table. */
+.setup-form,
+.setup-plan {
+  max-width: 720px;
+  margin: 0 auto;
+}
+.setup-form > .banner:not(:first-child) {
+  margin-top: 30px;
+}
+/* Game: two big choices. */
+.choice-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.choice,
+.number {
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--paper-light);
+  color: var(--accent);
+}
+.choice {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  min-height: 68px;
+  padding: 8px;
+}
+.choice strong {
+  font: 600 20px var(--serif);
+  font-variant: small-caps;
+}
+.choice small {
+  color: var(--muted);
+  font-size: 13px;
+}
+.choice[aria-pressed="true"],
+.number[aria-pressed="true"] {
+  background: var(--banner);
+  border-color: var(--maroon-dark);
+  color: var(--cream);
+  box-shadow:
+    inset 0 0 0 2px var(--banner),
+    inset 0 0 0 3px #f3dcc0;
+}
+.choice[aria-pressed="true"] small {
+  color: #f3dcc0;
+}
+/* Players: one button per allowed number. */
+.number-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(48px, 1fr));
+  gap: 8px;
+}
+.number {
+  min-height: 48px;
+  font: 600 20px var(--serif);
+}
+/* Extras: a row that switches on and off, and its rules beside it. */
+.addon-list {
+  list-style: none;
+  margin: 0;
+  padding: 0 4px 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--paper-light);
+}
+.addon-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.addon-item + .addon-item {
+  border-top: 1px solid var(--line-soft);
+}
+.addon {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 64px;
+  padding: 8px 4px 8px 0;
+  text-align: left;
+}
+.addon > img,
+.addon-art-empty {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+.addon-text {
+  flex: 1;
+  min-width: 0;
+}
+.addon-text strong {
+  display: block;
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 700;
+}
+.addon-text small {
+  display: block;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.4;
+}
+.addon:disabled small {
+  color: var(--accent);
+}
+/* The switch: a pill with a knob, maroon when on. */
+.switch {
+  position: relative;
+  flex-shrink: 0;
+  width: 42px;
+  height: 24px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--paper-deep);
+  transition: background 0.15s;
+}
+.switch::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #a8957d;
+  transition: transform 0.15s;
+}
+.addon[aria-pressed="true"] .switch {
+  background: var(--banner);
+  border-color: var(--maroon-dark);
+}
+.addon[aria-pressed="true"] .switch::after {
+  transform: translateX(18px);
+  background: var(--cream);
+}
+.addon-info {
+  width: 40px;
+  min-width: 40px;
+  color: var(--accent);
+  font: italic 600 19px var(--serif);
+}
+/* The Championship cards, chosen one by one under its row. */
+.card-picker {
+  padding: 0 8px 14px 52px;
+}
+.card-picker-head {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 0 8px;
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 700;
+}
+.card-picker-head span {
+  color: var(--muted);
+  font-weight: 600;
+}
+.card-picks {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+}
+.card-pick {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 52px;
+  padding: 5px 10px 5px 5px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--paper);
+  text-align: left;
+  color: var(--muted);
+}
+.card-pick img {
+  width: 28px;
+  height: 41px;
+  flex-shrink: 0;
+  object-fit: contain;
+  filter: grayscale(1);
+  opacity: 0.55;
+}
+.card-pick strong {
+  display: block;
+  font-size: 14px;
+  line-height: 1.25;
+}
+.card-pick small {
+  font-size: 12px;
+}
+.card-pick[aria-pressed="true"] {
+  border-color: var(--banner);
+  background: var(--paper-light);
+  box-shadow: inset 0 0 0 1px var(--banner);
+  color: var(--text);
+}
+.card-pick[aria-pressed="true"] strong {
+  color: var(--accent);
+}
+.card-pick[aria-pressed="true"] img {
+  filter: none;
+  opacity: 1;
+}
+.card-picker-note {
+  margin: 8px 0 0;
+  color: var(--accent);
+  font-size: 13px;
+}
+/* What will be used, and the button that confirms it: always in reach, at
+   the bottom of the screen (above the bottom bar on phones). */
+.confirm-bar {
+  position: sticky;
+  z-index: 4;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 28px -12px 0;
+  padding: 12px;
+  border-top: 2px solid var(--banner);
+  background: var(--paper);
+  box-shadow: 0 -8px 16px -10px #0000004d;
+}
+.confirm-summary {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  color: var(--text-soft);
+  font-size: 14px;
+  line-height: 1.45;
+}
+.confirm-actions {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+/* The setup for this table. */
+.setup-plan .table-card {
+  margin-bottom: 20px;
+}
+.setup-plan > .button.wide {
+  margin-top: 22px;
+}
+.setup-lines {
+  margin: 10px 0 8px;
+  padding-left: 20px;
+  color: var(--text);
+  font-size: 15px;
+  line-height: 1.55;
+}
+.setup-lines li + li {
+  margin-top: 6px;
+}
+.setup-lines li::marker {
+  color: var(--accent);
+}
+/* Dwarf cards: art, count and name. */
+.role-row {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0 0;
+  padding: 0;
+}
+.role-tile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 52px;
+  padding: 6px 12px 6px 6px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--paper);
+  text-align: left;
+  font-size: 14px;
+  color: var(--text);
+}
+.role-tile img {
+  width: 36px;
+  height: 53px;
+  object-fit: contain;
+}
+.role-count {
+  display: block;
+  color: var(--accent);
+  font: 600 18px var(--serif);
+}
+/* The tunnel network: start, 7 gaps, goals; portrait cards (2:3). */
+.tunnel {
+  display: grid;
+  grid-template-columns: repeat(var(--columns), minmax(0, 1fr));
+  grid-template-rows: repeat(5, auto);
+  gap: 3px;
+  margin: 14px 0 4px;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--paper-deep);
+}
+.tunnel .cell {
+  aspect-ratio: 2 / 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+}
+.tunnel .cell img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.tunnel .gap {
+  border: 1px dashed #b49c78;
+  border-radius: 4px;
+  color: var(--muted);
+  font: italic 13px var(--serif);
+}
+.tunnel .random-path {
+  border-style: solid;
+  border-color: var(--accent);
+  color: var(--accent);
+  font-size: 9px;
+  font-weight: 700;
+  text-align: center;
+  line-height: 1.2;
+  padding: 2px;
+}
+/* The postcard: two cards wide, one tall. */
+.tunnel .postcard {
+  aspect-ratio: auto;
+}
+.tunnel .postcard img {
+  object-fit: cover;
+  border-radius: 4px;
+}
+.choice:active,
+.number:active,
+.card-pick:active:not(:disabled),
+.addon:active:not(:disabled),
+.role-tile:active {
+  background-color: var(--tint);
+}
+@media (max-width: 760px) {
+  .confirm-bar {
+    bottom: var(--tabbar-space, 0px);
+    margin: 24px -16px 0;
+    padding: 10px 16px;
+  }
+}
+@media (max-width: 560px) {
+  .card-picker {
+    padding-left: 0;
+  }
+  .confirm-bar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+    padding-block: 8px;
+  }
+  .confirm-summary {
+    font-size: 13px;
+  }
+  .confirm-actions .button {
+    flex: 1;
+    min-height: 44px;
+    padding-block: 8px;
+  }
+}
+@media (max-width: 420px) {
+  .addon-list {
+    padding-left: 10px;
+  }
+
+  .addon {
+    gap: 10px;
+  }
+  .addon > img,
+  .addon-art-empty {
+    width: 30px;
+    height: 30px;
+  }
+  .addon-info {
+    width: 34px;
+    min-width: 34px;
+  }
+  .tunnel {
+    gap: 2px;
+    padding: 6px;
+  }
+  .tunnel .gap {
+    font-size: 11px;
+  }
+  .tunnel .random-path {
+    font-size: 7px;
+  }
+}
+@media (hover: hover) {
+  .choice:not([aria-pressed="true"]):hover,
+  .number:not([aria-pressed="true"]):hover,
+  .card-pick:not(:disabled):hover,
+  .addon:not(:disabled):hover,
+  .role-tile:hover {
+    background-color: var(--paper);
+    border-color: var(--accent);
+  }
+}

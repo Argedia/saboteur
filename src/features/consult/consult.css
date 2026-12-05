@@ -1,0 +1,78 @@
+/* Consultations: one structure for every dialog (cards, extras, rules). */
+.detail-heading {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  text-align: left;
+  margin-bottom: 14px;
+}
+.detail-heading img {
+  flex-shrink: 0;
+  display: block;
+  margin: 0;
+  object-fit: contain;
+}
+.detail-heading img.card {
+  width: 60px;
+  height: 88px;
+}
+.detail-heading img.round {
+  width: 76px;
+  height: 76px;
+}
+.alias {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.4;
+}
+.original-rule {
+  color: var(--text-soft);
+  font-size: 16px;
+  line-height: 1.65;
+  margin: 0;
+}
+.source-link {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  font-size: 15px;
+}
+.detail-meta {
+  margin: 4px 0 10px;
+}
+.detail-heading h2 {
+  margin: 0;
+  color: var(--accent);
+  font-variant: small-caps;
+}
+/* Long texts in short paragraphs, with a small gap between them. */
+.official-text + .official-text,
+.original-rule + .original-rule {
+  margin-top: 10px;
+}
+/* The rule in Spanish: the main text of a consultation. */
+.official {
+  margin-top: 4px;
+}
+.official-text {
+  margin: 0;
+  color: var(--text);
+  font-size: 17px;
+  line-height: 1.6;
+}
+/* The rulebook's original text, folded underneath. */
+.rule-fold {
+  margin-top: 18px;
+  border-top: 1px solid var(--line);
+}
+.rule-fold > summary {
+  font-weight: 600;
+}
+.rule-fold > summary .muted {
+  font-weight: 400;
+  font-size: 14px;
+}
+.rule-fold[open] > summary {
+  margin-bottom: 4px;
+}

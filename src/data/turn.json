@@ -1,0 +1,324 @@
+{
+  "intro": {
+    "label": "Partida",
+    "summary": "3 rondas. Empieza el más joven y se sigue en sentido horario; gana quien más oro tenga al final.",
+    "rule": "objetivo"
+  },
+  "options": [
+    {
+      "title": "Jugar 1 carta de camino",
+      "draw": "Roba 1",
+      "rule": "jugar-camino",
+      "points": [
+        {
+          "summary": "Junto a una carta que ya está en la mesa, en vertical como las demás: nunca atravesada.",
+          "rule": "jugar-camino"
+        },
+        {
+          "summary": "Sus caminos deben encajar con los de todas las cartas que toca.",
+          "rule": "jugar-camino"
+        },
+        {
+          "summary": "Debe quedar conectada sin cortes con la carta de inicio.",
+          "rule": "jugar-camino"
+        },
+        {
+          "when": ["s2"],
+          "summary": "La escalera ya cuenta como conectada; puente y doble curva, por uno de sus dos caminos.",
+          "rule": "escalera"
+        },
+        {
+          "when": ["base"],
+          "summary": "Si tienes un sabotaje delante, no puedes jugar caminos.",
+          "rule": "sabotaje"
+        },
+        {
+          "when": ["s2"],
+          "summary": "Si tienes delante un sabotaje o un atrapado, no puedes jugar caminos.",
+          "rule": "atrapado"
+        },
+        {
+          "when": ["cofres"],
+          "label": "Cofres del tesoro",
+          "summary": "Si conectas un camino boca abajo, se abre el cofre que tiene debajo.",
+          "rule": "cofres"
+        },
+        {
+          "when": ["vestuario"],
+          "label": "Vestuario",
+          "summary": "Si eres el primero en conectarlo, cambias tu carta de enano.",
+          "rule": "vestuario"
+        },
+        {
+          "when": ["fiesta"],
+          "label": "Fiesta en el túnel",
+          "summary": "Si eres el primero en conectarla, se recogen, barajan y reparten de nuevo todas las cartas de enano.",
+          "rule": "fiesta"
+        }
+      ],
+      "browse": {
+        "tab": "caminos",
+        "label": "Ver cartas de camino"
+      }
+    },
+    {
+      "title": "Jugar 1 carta de acción",
+      "draw": "Roba 1",
+      "rule": "jugar-accion",
+      "points": [
+        {
+          "summary": "Sabotaje: delante de otro jugador; le impide jugar caminos. Reparación: quita un sabotaje del mismo símbolo, tuyo o de otro.",
+          "rule": "sabotaje"
+        },
+        {
+          "summary": "Derrumbe: quita 1 camino de la red (ni el inicio ni un destino). Mapa: miras 1 destino en secreto y lo dejas igual.",
+          "rule": "derrumbe"
+        },
+        {
+          "summary": "Nunca más de 1 copia de la misma carta de acción delante de ti.",
+          "rule": "jugar-accion"
+        }
+      ],
+      "browse": {
+        "tab": "acciones",
+        "label": "Ver cartas de acción"
+      }
+    },
+    {
+      "when": ["s2"],
+      "title": "Descartar 2 y quitar 1 carta de delante de ti",
+      "draw": "Roba 1",
+      "rule": "descartar-dos",
+      "points": [
+        {
+          "summary": "Quitas 1 carta de acción tuya; sigues con 1 carta menos en la mano.",
+          "rule": "descartar-dos"
+        }
+      ]
+    },
+    {
+      "when": ["base"],
+      "title": "Pasar",
+      "draw": "Roba 1",
+      "rule": "pasar-base",
+      "points": [
+        {
+          "summary": "Si no puedes o no quieres jugar: descarta 1 carta cualquiera boca abajo.",
+          "rule": "pasar-base"
+        }
+      ]
+    },
+    {
+      "when": ["s2"],
+      "title": "Pasar",
+      "draw": "Roba 1 a 3",
+      "rule": "pasar-s2",
+      "points": [
+        {
+          "summary": "Descarta de 1 a 3 cartas boca abajo y roba las mismas.",
+          "rule": "pasar-s2"
+        }
+      ]
+    },
+    {
+      "when": ["peaje"],
+      "title": "Poner un enano del peaje",
+      "draw": "No robas",
+      "rule": "peaje",
+      "points": [
+        {
+          "summary": "Descarta 1 carta y bloquea el extremo abierto de un camino. Cada enano, una vez por ronda.",
+          "rule": "peaje"
+        },
+        {
+          "summary": "Para poner un camino donde está el enano, se paga 1 de oro a quien lo puso.",
+          "rule": "peaje"
+        }
+      ]
+    }
+  ],
+  "draw": [
+    {
+      "when": ["base"],
+      "label": "Al acabar tu turno",
+      "summary": "Roba 1 carta del mazo. Después juega quien está a tu izquierda.",
+      "rule": "turno-base"
+    },
+    {
+      "when": ["s2"],
+      "label": "Al acabar tu turno",
+      "summary": "Roba 1 carta del mazo (si pasaste, tantas como descartaste). Después juega quien está a tu izquierda.",
+      "rule": "turno-s2"
+    },
+    {
+      "when": ["peaje"],
+      "summary": "Si pusiste un enano del peaje, no robas.",
+      "rule": "peaje"
+    },
+    {
+      "when": ["base"],
+      "summary": "Si el mazo se agota, ya no se roba y el descarte no se baraja.",
+      "rule": "turno-base",
+      "note": true
+    },
+    {
+      "when": ["s2"],
+      "summary": "Si el mazo se agota, ya no se roba. Si te quedas sin cartas, se te salta el turno.",
+      "rule": "turno-s2",
+      "note": true
+    }
+  ],
+  "after": [
+    {
+      "when": ["campeonato"],
+      "label": "En el turno de otro",
+      "summary": "Veto: anula la carta de camino o acción que acaba de jugar. Roba él y luego tú.",
+      "rule": "veto"
+    }
+  ],
+  "end": [
+    {
+      "label": "Tu camino llega a un destino",
+      "summary": "Si está conectado sin cortes con el inicio, el destino se revela. Oro: la ronda termina. Piedra: la ronda sigue y el destino se deja girado si hace falta para que sus caminos encajen.",
+      "rule": "destinos"
+    },
+    {
+      "when": ["nuevos-destinos"],
+      "label": "Nuevos destinos",
+      "summary": "Saco de oro, dragón o araña gigante: se aplica su efecto al revelarlo.",
+      "rule": "nuevos-destinos"
+    },
+    {
+      "when": ["base"],
+      "label": "Se acaban las cartas",
+      "summary": "La ronda también termina si nadie tiene ya cartas en la mano.",
+      "rule": "fin-ronda-base"
+    },
+    {
+      "when": ["s2"],
+      "label": "Se acaban las cartas",
+      "summary": "La ronda también termina si nadie tiene ya cartas en la mano.",
+      "rule": "fin-ronda-s2"
+    },
+    {
+      "when": ["base"],
+      "summary": "Al terminar, todos revelan su carta de enano y se reparte el oro.",
+      "rule": "fin-ronda-base",
+      "note": true
+    },
+    {
+      "when": ["s2"],
+      "summary": "Al terminar, se reparte el oro.",
+      "rule": "fin-ronda-s2",
+      "note": true
+    }
+  ],
+  "gold": [
+    {
+      "when": ["base", "!torneo"],
+      "label": "Ganan los buscadores",
+      "summary": "Se roban tantas cartas de oro como buscadores hubo. Quien llegó al oro las toma, elige 1 y pasa el resto en sentido antihorario; cada buscador elige 1. Los saboteadores, nada.",
+      "rule": "oro-base"
+    },
+    {
+      "when": ["base", "!torneo"],
+      "summary": "Si conectó el oro un saboteador, ganan igual los buscadores: reparte desde el primer buscador a su derecha.",
+      "rule": "oro-base",
+      "note": true
+    },
+    {
+      "when": ["base", "!torneo"],
+      "label": "Ganan los saboteadores (nadie llegó al oro)",
+      "summary": "1 saboteador: 4 pepitas. 2 o 3: 3 cada uno. 4: 2 cada uno.",
+      "rule": "oro-base"
+    },
+    {
+      "when": ["base", "!torneo"],
+      "summary": "Si en la ronda no había saboteadores (puede pasar con 3 o 4 jugadores), nadie cobra.",
+      "rule": "oro-base",
+      "note": true
+    },
+    {
+      "when": ["base", "!torneo"],
+      "summary": "Cada uno guarda sus cartas de oro en secreto hasta el final.",
+      "rule": "oro-base",
+      "note": true
+    },
+    {
+      "when": ["base", "campeonato", "!torneo"],
+      "summary": "Enano codicioso: 4 de oro, solo si conectó él el oro.",
+      "rule": "enano-codicioso"
+    },
+    {
+      "when": ["enano-saboteado"],
+      "summary": "Enano saboteado: los buscadores con un sabotaje delante no cobran; sus cartas pasan a los demás.",
+      "rule": "enano-saboteado"
+    },
+    {
+      "when": ["torneo"],
+      "label": "Ganan los buscadores",
+      "summary": "Quien llegó al oro: 3. Los demás buscadores: 2 cada uno.",
+      "rule": "torneo"
+    },
+    {
+      "when": ["torneo"],
+      "label": "Gana un enano codicioso",
+      "summary": "4 de oro, si conectó él el oro. Nadie más cobra.",
+      "rule": "torneo"
+    },
+    {
+      "when": ["torneo"],
+      "label": "Ganan los saboteadores",
+      "summary": "3 cada uno. Con 5 jugadores, el único saboteador recibe 4.",
+      "rule": "torneo"
+    },
+    {
+      "when": ["s2"],
+      "summary": "El jefe cobra 1 menos; el aprovechado, 2 menos.",
+      "rule": "oro-s2"
+    },
+    {
+      "when": ["s2"],
+      "summary": "Una puerta en el camino al oro: solo gana el equipo de su color.",
+      "rule": "puerta"
+    },
+    {
+      "when": ["s2"],
+      "summary": "Quien sigue atrapado no cuenta para el grupo ni puede robar.",
+      "rule": "atrapado"
+    },
+    {
+      "when": ["s2"],
+      "summary": "Geólogos: 1 de oro por cristal visible, a repartir entre los dos.",
+      "rule": "geologo"
+    },
+    {
+      "when": ["s2"],
+      "summary": "Después, los robos: empieza el último que jugó uno y se sigue en sentido horario.",
+      "rule": "robo"
+    }
+  ],
+  "goldTable": [
+    ["1 enano", "5"],
+    ["2 enanos", "4"],
+    ["3 enanos", "3"],
+    ["4 enanos", "2"],
+    ["5 o más", "1"]
+  ],
+  "next": [
+    {
+      "when": ["base"],
+      "summary": "Se prepara todo como al principio: enanos, inicio y destinos, mazo y mano. Cada uno conserva su oro. Empieza quien está a la izquierda de quien jugó la última carta.",
+      "rule": "nueva-ronda-base"
+    },
+    {
+      "when": ["s2"],
+      "summary": "Se baraja todo, también las 10 apartadas, y se apartan otras 10. Empieza quien está a la izquierda de quien jugó la última carta.",
+      "rule": "nueva-ronda-s2"
+    },
+    {
+      "summary": "Tras la tercera ronda se suman las pepitas: gana quien tenga más. Los empates comparten la victoria.",
+      "rule": "fin-partida"
+    }
+  ]
+}

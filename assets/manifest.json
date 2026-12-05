@@ -1,0 +1,795 @@
+[
+  {
+    "file": "cards/buscador.webp",
+    "pdfPage": 3,
+    "xref": 513,
+    "size": [
+      57,
+      88
+    ]
+  },
+  {
+    "file": "cards/saboteador.webp",
+    "pdfPage": 3,
+    "xref": 515,
+    "size": [
+      57,
+      88
+    ]
+  },
+  {
+    "file": "cards/inicio.webp",
+    "pdfPage": 5,
+    "clip": [
+      15,
+      147,
+      43,
+      191
+    ],
+    "size": [
+      112,
+      176
+    ]
+  },
+  {
+    "file": "cards/destino.webp",
+    "pdfPage": 5,
+    "clip": [
+      242,
+      148,
+      270,
+      191
+    ],
+    "size": [
+      112,
+      172
+    ]
+  },
+  {
+    "file": "cards/destino-oro.webp",
+    "pdfPage": 8,
+    "clip": [
+      51,
+      176,
+      83,
+      226
+    ],
+    "size": [
+      128,
+      200
+    ]
+  },
+  {
+    "file": "cards/sabotaje.webp",
+    "pdfPage": 7,
+    "clip": [
+      14,
+      14,
+      81,
+      64
+    ],
+    "size": [
+      268,
+      200
+    ]
+  },
+  {
+    "file": "cards/reparacion.webp",
+    "pdfPage": 7,
+    "clip": [
+      14,
+      92,
+      81,
+      142
+    ],
+    "size": [
+      268,
+      200
+    ]
+  },
+  {
+    "file": "cards/reparacion-doble.webp",
+    "pdfPage": 7,
+    "clip": [
+      14,
+      149,
+      81,
+      199
+    ],
+    "size": [
+      268,
+      200
+    ]
+  },
+  {
+    "file": "cards/derrumbe.webp",
+    "pdfPage": 7,
+    "clip": [
+      14,
+      221,
+      46,
+      271
+    ],
+    "size": [
+      128,
+      200
+    ]
+  },
+  {
+    "file": "cards/mapa.webp",
+    "pdfPage": 7,
+    "clip": [
+      15,
+      284,
+      46,
+      333
+    ],
+    "size": [
+      124,
+      196
+    ]
+  },
+  {
+    "file": "cards/buscador-azul.webp",
+    "pdfPage": 10,
+    "xref": 746,
+    "size": [
+      79,
+      116
+    ]
+  },
+  {
+    "file": "cards/buscador-verde.webp",
+    "pdfPage": 10,
+    "xref": 758,
+    "size": [
+      79,
+      116
+    ]
+  },
+  {
+    "file": "cards/jefe.webp",
+    "pdfPage": 11,
+    "clip": [
+      11,
+      47,
+      49,
+      103
+    ],
+    "size": [
+      152,
+      224
+    ]
+  },
+  {
+    "file": "cards/aprovechado.webp",
+    "pdfPage": 11,
+    "clip": [
+      11,
+      136,
+      49,
+      191
+    ],
+    "size": [
+      152,
+      220
+    ]
+  },
+  {
+    "file": "cards/geologo.webp",
+    "pdfPage": 11,
+    "clip": [
+      11,
+      244,
+      49,
+      300
+    ],
+    "size": [
+      152,
+      224
+    ]
+  },
+  {
+    "file": "cards/puente.webp",
+    "pdfPage": 13,
+    "clip": [
+      11,
+      77,
+      49,
+      133
+    ],
+    "size": [
+      152,
+      224
+    ]
+  },
+  {
+    "file": "cards/doble-curva.webp",
+    "pdfPage": 13,
+    "clip": [
+      11,
+      134,
+      49,
+      190
+    ],
+    "size": [
+      152,
+      224
+    ]
+  },
+  {
+    "file": "cards/escalera.webp",
+    "pdfPage": 13,
+    "clip": [
+      11,
+      191,
+      49,
+      246
+    ],
+    "size": [
+      152,
+      220
+    ]
+  },
+  {
+    "file": "cards/puerta.webp",
+    "pdfPage": 13,
+    "clip": [
+      11,
+      257,
+      49,
+      312
+    ],
+    "size": [
+      152,
+      220
+    ]
+  },
+  {
+    "file": "cards/cristal.webp",
+    "pdfPage": 13,
+    "clip": [
+      14,
+      319,
+      46,
+      350
+    ],
+    "size": [
+      128,
+      124
+    ]
+  },
+  {
+    "file": "cards/robo.webp",
+    "pdfPage": 14,
+    "clip": [
+      11,
+      29,
+      49,
+      85
+    ],
+    "size": [
+      152,
+      224
+    ]
+  },
+  {
+    "file": "cards/manos-quietas.webp",
+    "pdfPage": 14,
+    "clip": [
+      11,
+      100,
+      49,
+      156
+    ],
+    "size": [
+      152,
+      224
+    ]
+  },
+  {
+    "file": "cards/atrapado.webp",
+    "pdfPage": 14,
+    "clip": [
+      11,
+      156,
+      49,
+      212
+    ],
+    "size": [
+      152,
+      224
+    ]
+  },
+  {
+    "file": "cards/libertad.webp",
+    "pdfPage": 14,
+    "clip": [
+      11,
+      220,
+      49,
+      275
+    ],
+    "size": [
+      152,
+      220
+    ]
+  },
+  {
+    "file": "cards/inspeccion.webp",
+    "pdfPage": 14,
+    "clip": [
+      11,
+      279,
+      49,
+      334
+    ],
+    "size": [
+      152,
+      220
+    ]
+  },
+  {
+    "file": "cards/cambio-sombrero.webp",
+    "pdfPage": 15,
+    "clip": [
+      11,
+      11,
+      49,
+      67
+    ],
+    "size": [
+      152,
+      224
+    ]
+  },
+  {
+    "file": "cards/cambio-manos.webp",
+    "pdfPage": 15,
+    "clip": [
+      11,
+      69,
+      49,
+      124
+    ],
+    "size": [
+      152,
+      220
+    ]
+  },
+  {
+    "file": "cards/enano-codicioso.webp",
+    "pdfPage": 18,
+    "clip": [
+      16,
+      138,
+      44,
+      185
+    ],
+    "size": [
+      112,
+      188
+    ]
+  },
+  {
+    "file": "cards/cambio-destinos.webp",
+    "pdfPage": 18,
+    "clip": [
+      14,
+      307,
+      46,
+      356
+    ],
+    "size": [
+      128,
+      196
+    ]
+  },
+  {
+    "file": "cards/filon.webp",
+    "pdfPage": 19,
+    "clip": [
+      16,
+      16,
+      45,
+      62
+    ],
+    "size": [
+      116,
+      184
+    ]
+  },
+  {
+    "file": "cards/veto.webp",
+    "pdfPage": 19,
+    "clip": [
+      16,
+      82,
+      44,
+      129
+    ],
+    "size": [
+      112,
+      188
+    ]
+  },
+  {
+    "file": "cards/cambio-sentido.webp",
+    "pdfPage": 19,
+    "clip": [
+      16,
+      147,
+      45,
+      194
+    ],
+    "size": [
+      116,
+      188
+    ]
+  },
+  {
+    "file": "cards/maestro-artesano.webp",
+    "pdfPage": 19,
+    "clip": [
+      16,
+      205,
+      45,
+      251
+    ],
+    "size": [
+      116,
+      184
+    ]
+  },
+  {
+    "file": "cards/explorador.webp",
+    "pdfPage": 19,
+    "clip": [
+      16,
+      261,
+      45,
+      308
+    ],
+    "size": [
+      116,
+      188
+    ]
+  },
+  {
+    "file": "cards/desvio.webp",
+    "pdfPage": 19,
+    "clip": [
+      16,
+      315,
+      45,
+      361
+    ],
+    "size": [
+      116,
+      184
+    ]
+  },
+  {
+    "file": "cards/saco-oro.webp",
+    "pdfPage": 22,
+    "clip": [
+      13,
+      191,
+      46,
+      224
+    ],
+    "size": [
+      132,
+      132
+    ]
+  },
+  {
+    "file": "cards/dragon.webp",
+    "pdfPage": 22,
+    "clip": [
+      139,
+      192,
+      171,
+      225
+    ],
+    "size": [
+      128,
+      132
+    ]
+  },
+  {
+    "file": "cards/arana.webp",
+    "pdfPage": 22,
+    "clip": [
+      13,
+      235,
+      46,
+      268
+    ],
+    "size": [
+      132,
+      132
+    ]
+  },
+  {
+    "file": "cards/cofre-oro.webp",
+    "pdfPage": 24,
+    "clip": [
+      11,
+      127,
+      54,
+      169
+    ],
+    "size": [
+      172,
+      168
+    ]
+  },
+  {
+    "file": "cards/cofre-sin-mapas.webp",
+    "pdfPage": 24,
+    "clip": [
+      11,
+      164,
+      54,
+      206
+    ],
+    "size": [
+      172,
+      168
+    ]
+  },
+  {
+    "file": "cards/cofre-sin-robar.webp",
+    "pdfPage": 24,
+    "clip": [
+      11,
+      200,
+      54,
+      243
+    ],
+    "size": [
+      172,
+      172
+    ]
+  },
+  {
+    "file": "cards/cofre-carta-extra.webp",
+    "pdfPage": 24,
+    "clip": [
+      11,
+      237,
+      54,
+      280
+    ],
+    "size": [
+      172,
+      172
+    ]
+  },
+  {
+    "file": "cards/cofre-alejar.webp",
+    "pdfPage": 24,
+    "clip": [
+      11,
+      275,
+      54,
+      317
+    ],
+    "size": [
+      172,
+      168
+    ]
+  },
+  {
+    "file": "cards/cofre-robar-mano.webp",
+    "pdfPage": 24,
+    "clip": [
+      11,
+      312,
+      54,
+      354
+    ],
+    "size": [
+      172,
+      168
+    ]
+  },
+  {
+    "file": "cards/cofre-elegir.webp",
+    "pdfPage": 25,
+    "clip": [
+      11,
+      11,
+      54,
+      54
+    ],
+    "size": [
+      172,
+      172
+    ]
+  },
+  {
+    "file": "cards/cofre-espiar.webp",
+    "pdfPage": 25,
+    "clip": [
+      11,
+      49,
+      54,
+      91
+    ],
+    "size": [
+      172,
+      168
+    ]
+  },
+  {
+    "file": "cards/cofre-rebuscar.webp",
+    "pdfPage": 25,
+    "clip": [
+      11,
+      87,
+      54,
+      129
+    ],
+    "size": [
+      172,
+      168
+    ]
+  },
+  {
+    "file": "cards/cofre-descartar.webp",
+    "pdfPage": 25,
+    "clip": [
+      11,
+      138,
+      54,
+      180
+    ],
+    "size": [
+      172,
+      168
+    ]
+  },
+  {
+    "file": "cards/peaje.webp",
+    "pdfPage": 20,
+    "clip": [
+      211,
+      84,
+      271,
+      138
+    ],
+    "size": [
+      240,
+      216
+    ]
+  },
+  {
+    "file": "sets/saboteur-2.webp",
+    "pdfPage": 10,
+    "clip": [
+      238,
+      109,
+      271,
+      142
+    ],
+    "size": [
+      132,
+      132
+    ]
+  },
+  {
+    "file": "sets/nuevos-destinos.webp",
+    "pdfPage": 22,
+    "clip": [
+      238,
+      36,
+      271,
+      69
+    ],
+    "size": [
+      132,
+      132
+    ]
+  },
+  {
+    "file": "sets/cofres.webp",
+    "pdfPage": 23,
+    "clip": [
+      238,
+      60,
+      271,
+      93
+    ],
+    "size": [
+      132,
+      132
+    ]
+  },
+  {
+    "file": "cards/vestuario.webp",
+    "pdfPage": 21,
+    "xref": 1273,
+    "size": [
+      64,
+      48
+    ]
+  },
+  {
+    "file": "cards/fiesta.webp",
+    "pdfPage": 21,
+    "xref": 1277,
+    "size": [
+      63,
+      48
+    ]
+  },
+  {
+    "file": "texture/parchment.webp",
+    "pdfPage": 2,
+    "xref": 1762,
+    "size": [
+      565,
+      769
+    ]
+  },
+  {
+    "file": "texture/stone.webp",
+    "pdfPage": 3,
+    "xref": 1845,
+    "size": [
+      623,
+      857
+    ]
+  },
+  {
+    "file": "branding/logo.webp",
+    "pdfPage": 4,
+    "xref": 644,
+    "size": [
+      532,
+      94
+    ]
+  },
+  {
+    "file": "branding/icon-512.png",
+    "pdfPage": 1,
+    "clip": [
+      82,
+      74,
+      202,
+      194
+    ]
+  },
+  {
+    "file": "branding/icon-192.png",
+    "pdfPage": 1,
+    "clip": [
+      82,
+      74,
+      202,
+      194
+    ]
+  },
+  {
+    "file": "branding/icon-180.png",
+    "pdfPage": 1,
+    "clip": [
+      82,
+      74,
+      202,
+      194
+    ]
+  },
+  {
+    "file": "branding/icon-32.png",
+    "pdfPage": 1,
+    "clip": [
+      82,
+      74,
+      202,
+      194
+    ]
+  }
+]

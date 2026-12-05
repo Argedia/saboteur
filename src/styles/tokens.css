@@ -1,0 +1,59 @@
+/* Design tokens: the look of the rulebook. Parchment pages on a frame of navy
+   stone, maroon banners and accents, dark text; Saboteur 2 pages use dark
+   banners instead (body[data-game="s2"], set in main.js). Each file keeps
+   its own sizes; variables set elsewhere: --dialog-pad (ui/dialog.css) and --header-h
+   (measured by ui/scroll.js).
+
+   Breakpoints cannot be variables in media queries; they are always:
+   - max-width 760px: phones. Sections in a bottom bar, no page titles,
+     dialogs as bottom sheets. (min-width 761px: desktop.)
+   - max-width 560px: one column.
+   - max-width 420px and 359px: narrow phones (iPhone SE and smaller).
+   Hover styles only apply where a real pointer can hover. Inside each file,
+   media queries come after the rules, one block per query. */
+:root {
+  /* Surfaces: the page, lighter boxes on it, a deeper inset. */
+  --paper: #fdf4dc;
+  --paper-light: #fffaee;
+  --paper-deep: #f3e3c1;
+  --stone: #0c0741;
+  --stone-deep: #000032;
+  /* Lines */
+  --line: #d8bf98;
+  --line-soft: #e9d7b6;
+  /* Text */
+  --text: #231f20;
+  --text-soft: #3d3430;
+  --muted: #6f5e4e;
+  --on-stone: #efe6d2;
+  --on-stone-dim: #b8b3cf;
+  /* Banners and accents: the rulebook's maroon; Saboteur 2's near-black. */
+  --maroon: #7d2426;
+  --maroon-dark: #5f1a1c;
+  --accent: #833028;
+  --banner: var(--maroon);
+  --cream: #fff6de;
+  --gold: #e9b949;
+  --tint: #7d242618;
+  --tint-faint: #7d24260b;
+
+  /* Titles and numbers: a classical serif with lining figures. */
+  --serif:
+    "Palatino Linotype", Palatino, "Book Antiqua", "Times New Roman", serif;
+
+  font-family: "Frutiger", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  color: var(--text);
+  /* The rulebook's page textures (scripts/extract_content.py) are set where
+     they are used: a url() in a variable resolves differently by browser. */
+  background: var(--stone) url("../../assets/texture/stone.webp");
+  color-scheme: light;
+}
+body[data-game="s2"] {
+  --banner: #231f20;
+}
+@media (max-width: 760px) {
+  :root {
+    /* Room under the page for the bottom bar of sections. */
+    --tabbar-space: calc(62px + env(safe-area-inset-bottom));
+  }
+}
